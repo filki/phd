@@ -1,5 +1,7 @@
 # PhD — workspace badawczy
 
+> **Krótki status:** [docs/STATUS.md](docs/STATUS.md) — co ustalone, co jest propozycją, co otwarte.
+
 **Utworzono:** 2026-12-23 · **Status:** start · **Opiekun:** uzupełnij → [admin/supervisor.md](admin/supervisor.md)
 
 Doktorat z informatyki / data science / AI. **Tytuł roboczy (23.12.2026):** **Self-Perpetuating Conformational Memory Networks for Continual Learning (SPCMN)**.

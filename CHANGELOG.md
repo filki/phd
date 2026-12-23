@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### 2026-12-23 — krótki status w plain language
+- Dodano docs/STATUS.md: rozdział ustaleń, propozycji i otwartych kwestii; link w README.
+
 ### 2026-12-23 — SPCMN A16: lokalny odczyt B vs propagujący C
 - Dodano docs/research-update-a16.md: decyzja A16, P1′, minimalny statyczny Model B i plan porównania B/C.
 - Ustalono: primary endpoint, test zależny, budżet informacyjny, kontrola confoundera dostępu.
