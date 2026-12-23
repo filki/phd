@@ -22,3 +22,4 @@ build/
 literature/pdfs/
 experiments/runs/
 experiments/outputs/
+.uv-cache/

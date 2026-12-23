@@ -8,6 +8,7 @@ Stan: 2026-12-23 · nowy workspace
 - Kierunek: world models. Punkt wyjścia: linia RSSM/Dreamer oraz DIAMOND.
 - Pomysł roboczy: model świata inspirowany prionami, który po uszkodzeniu warstw odbudowuje wiedzę.
 - Opiekun: masz go — uzupełnij [admin/supervisor.md](../admin/supervisor.md).
+- Narzędzia: [docs/ai-research-toolkit.md](ai-research-toolkit.md) — uruchom bash scripts/phd-research --help.
 
 ## Po kwerendzie (21–23.12.2026)
 

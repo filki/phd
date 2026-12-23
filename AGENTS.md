@@ -33,6 +33,13 @@ Decyzje o kierunku podejmuje doktorant z opiekunem — agent nie podejmuje ich z
 - Bramka: bash scripts/gate.sh (składnia, testy; lint, gdy narzędzia są dostępne).
 - Nowy kod = test. Wyniki surowe idą do katalogów ignorowanych przez git, a podsumowanie do experiments/results.md.
 
+## Narzędzia badawcze
+
+- CLI: scripts/phd-research; instrukcja: docs/ai-research-toolkit.md.
+- Kod: src/phd_tools/, testy: tests/. Bramka: bash scripts/gate.sh.
+- Projektowy skill: .agents/skills/phd-research/SKILL.md — używaj do szukania literatury i notatek.
+- Abstrakt z API to nie pełny tekst; nie cytuj bez sprawdzenia.
+
 ## Skille
 
 - Skille z ai_factory/SKILLS.md ładuj tylko, gdy zadanie tego wymaga.

@@ -16,6 +16,13 @@ utraconą funkcję po uszkodzeniu warstw, korzystając z zachowanego „szablonu
 3. [literature/reading-list.md](literature/reading-list.md) — 5 pozycji na start.
 4. [admin/supervisor.md](admin/supervisor.md) — **uzupełnij** dane opiekuna i ustalenia.
 
+
+## Narzędzia
+
+- [docs/ai-research-toolkit.md](docs/ai-research-toolkit.md) — `phd-research`: arXiv/OpenAlex, notatki, PDF-y.
+- Szybki start: `bash scripts/phd-research --help`.
+- Skill projektowy: `.agents/skills/phd-research/SKILL.md`.
+
 ## Struktura
 
 | Katalog | Do czego |

@@ -3,6 +3,8 @@
 set -u
 # Hooki git startuja z okrojonym PATH — uzupelniamy typowe lokalizacje narzedzi.
 export PATH="$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+# Uv cache often lives in a read-only home cache; keep a local one.
+export UV_CACHE_DIR="${UV_CACHE_DIR:-$PWD/.uv-cache}"
 fail=0
 files=$(git ls-files)
 # git ls-files nie widzi pracy przed commitem — lint i typy musza ja lapac.

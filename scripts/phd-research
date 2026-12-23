@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Wrapper for the dependency-free phd-research CLI.
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+exec env PYTHONPATH="$ROOT/src" python3 -m phd_tools "$@"
