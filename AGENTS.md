@@ -36,6 +36,7 @@ Decyzje o kierunku podejmuje doktorant z opiekunem — agent nie podejmuje ich z
 ## Narzędzia badawcze
 
 - CLI: scripts/phd-research; instrukcja: docs/ai-research-toolkit.md.
+- Biblioteka: literature/library/references.json (29 prac; 6 tematów, 17 ★) + Zotero 11 Local API; `phd-research library list|search|show`. Pole starred to priorytet użytkownika.
 - Kod: src/phd_tools/, testy: tests/. Bramka: bash scripts/gate.sh.
 - Projektowy skill: .agents/skills/phd-research/SKILL.md — używaj do szukania literatury i notatek.
 - Abstrakt z API to nie pełny tekst; nie cytuj bez sprawdzenia.

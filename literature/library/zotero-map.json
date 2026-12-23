@@ -1,0 +1,206 @@
+{
+  "snapshot": "2026-12-23",
+  "app": "Zotero 11.0 (Homebrew cask, /Applications/Zotero.app)",
+  "api": "http://localhost:23119/api/users/0",
+  "root_collection": {
+    "key": "7EGKX8SY",
+    "name": "Self-Perpetuating Conformational Memory Networks for Continual Learning"
+  },
+  "collections": [
+    {
+      "key": "7EGKX8SY",
+      "name": "Self-Perpetuating Conformational Memory Networks for Continual Learning",
+      "parent": null,
+      "num_items": 29
+    },
+    {
+      "key": "WUHRGTDW",
+      "name": "★ Starred (17)",
+      "parent": "7EGKX8SY",
+      "num_items": 17
+    },
+    {
+      "key": "TWELCXKW",
+      "name": "1. Samoorganizacja, propagacja i regeneracja informacji",
+      "parent": "7EGKX8SY",
+      "num_items": 5
+    },
+    {
+      "key": "46DXM9CM",
+      "name": "2. Pamięć asocjacyjna i reprezentacja stanów",
+      "parent": "7EGKX8SY",
+      "num_items": 5
+    },
+    {
+      "key": "V5WTR5TV",
+      "name": "3. World models",
+      "parent": "7EGKX8SY",
+      "num_items": 6
+    },
+    {
+      "key": "47WRJQFS",
+      "name": "4. Biological computing i pamięć konformacyjna",
+      "parent": "7EGKX8SY",
+      "num_items": 7
+    },
+    {
+      "key": "E4DWL9SS",
+      "name": "5. Adaptacyjne sieci, niepewność i uczenie się",
+      "parent": "7EGKX8SY",
+      "num_items": 4
+    },
+    {
+      "key": "C64TXZ4E",
+      "name": "6. RSSM i DIAMOND — wcześniejszy kierunek badań",
+      "parent": "7EGKX8SY",
+      "num_items": 2
+    }
+  ],
+  "items": [
+    {
+      "citekey": "mordvintsev2020growing",
+      "zotero_key": "LWJVQZ9J",
+      "item_type": "journalArticle"
+    },
+    {
+      "citekey": "chaudhuri2016computational",
+      "zotero_key": "6Y85CII4",
+      "item_type": "journalArticle"
+    },
+    {
+      "citekey": "benna2016computational",
+      "zotero_key": "WSV863RN",
+      "item_type": "journalArticle"
+    },
+    {
+      "citekey": "pajouheshgar2025exploring",
+      "zotero_key": "FH2W6EPQ",
+      "item_type": "journalArticle"
+    },
+    {
+      "citekey": "masumori2026structured",
+      "zotero_key": "TUHFDHR4",
+      "item_type": "journalArticle"
+    },
+    {
+      "citekey": "kossio2021drifting",
+      "zotero_key": "K9LWNHJN",
+      "item_type": "journalArticle"
+    },
+    {
+      "citekey": "pang2025nonhebbian",
+      "zotero_key": "VJUSLFSA",
+      "item_type": "journalArticle"
+    },
+    {
+      "citekey": "heinrich2011protein",
+      "zotero_key": "CB5ATLU4",
+      "item_type": "journalArticle"
+    },
+    {
+      "citekey": "csermely2020learning",
+      "zotero_key": "IJWZNAKF",
+      "item_type": "journalArticle"
+    },
+    {
+      "citekey": "hervas2020cryoem",
+      "zotero_key": "92HWJPSH",
+      "item_type": "journalArticle"
+    },
+    {
+      "citekey": "gross2008adaptive",
+      "zotero_key": "ISB8R4UP",
+      "item_type": "journalArticle"
+    },
+    {
+      "citekey": "razmi2022adaptive",
+      "zotero_key": "2PXNB8UP",
+      "item_type": "journalArticle"
+    },
+    {
+      "citekey": "gershman2017computational",
+      "zotero_key": "5TRAU6T8",
+      "item_type": "journalArticle"
+    },
+    {
+      "citekey": "saighi2025autonomous",
+      "zotero_key": "S8B2U2LZ",
+      "item_type": "journalArticle"
+    },
+    {
+      "citekey": "nassar2019statistical",
+      "zotero_key": "VB9CW8XW",
+      "item_type": "journalArticle"
+    },
+    {
+      "citekey": "bakst2023experiencedriven",
+      "zotero_key": "22A97QA4",
+      "item_type": "journalArticle"
+    },
+    {
+      "citekey": "hafner2019learning",
+      "zotero_key": "UZYIBF83",
+      "item_type": "conferencePaper"
+    },
+    {
+      "citekey": "alonso2024diffusion",
+      "zotero_key": "BXVRTJKP",
+      "item_type": "conferencePaper"
+    },
+    {
+      "citekey": "najarro2022hypernca",
+      "zotero_key": "SW2T7JQD",
+      "item_type": "preprint"
+    },
+    {
+      "citekey": "paladini2026selfrepairing",
+      "zotero_key": "ZIV4ZV6H",
+      "item_type": "conferencePaper"
+    },
+    {
+      "citekey": "ramsauer2020hopfield",
+      "zotero_key": "AZZAYGHN",
+      "item_type": "conferencePaper"
+    },
+    {
+      "citekey": "morad2021graph",
+      "zotero_key": "S9SEUGVC",
+      "item_type": "preprint"
+    },
+    {
+      "citekey": "prorokovic2026online",
+      "zotero_key": "BH729NHH",
+      "item_type": "preprint"
+    },
+    {
+      "citekey": "zhang2020world",
+      "zotero_key": "DDNNDJFB",
+      "item_type": "conferencePaper"
+    },
+    {
+      "citekey": "seo2022masked",
+      "zotero_key": "TFKLPLAM",
+      "item_type": "conferencePaper"
+    },
+    {
+      "citekey": "sun2024learning",
+      "zotero_key": "PFIVUBA7",
+      "item_type": "conferencePaper"
+    },
+    {
+      "citekey": "malato2025zeroshot",
+      "zotero_key": "8TIZ67CJ",
+      "item_type": "conferencePaper"
+    },
+    {
+      "citekey": "yang2026worldasgraph",
+      "zotero_key": "2DEZ7ATC",
+      "item_type": "preprint"
+    },
+    {
+      "citekey": "sun2026memwm",
+      "zotero_key": "L4UT6WKF",
+      "item_type": "preprint"
+    }
+  ]
+}

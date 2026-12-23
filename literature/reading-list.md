@@ -1,5 +1,7 @@
 # Reading list
 
+> Posegregowana biblioteka 29 prac (6 tematów, 17 ★): [literature/library/index.md](library/index.md). JSON: library/references.json · Zotero 11: kolekcja o tytule doktoratu.
+
 Stan: 2026-12-23. Odhaczaj [x]; notatki → literature/notes/.
 
 ## Minimum na start (w tej kolejności)

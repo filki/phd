@@ -10,7 +10,8 @@ Lekki, bezależnościowy zestaw do codziennej pracy z literaturą:
 - `show` — metadane + abstrakt,
 - `note` — szkielet notatki w literature/notes/,
 - `fetch` — PDF z arXiv do literature/pdfs/,
-- `grep` — pełnotekstowe szukanie w pobranych PDF-ach (pdftotext).
+- `grep` — pełnotekstowe szukanie w pobranych PDF-ach (pdftotext),
+- `library` — lokalna biblioteka 29 prac (JSON): list / search / show.
 
 To nie jest agent LLM: nie streszcza i nie generuje hipotez — daje materiał i provenance.
 Nie zastępuje PaperQA2 (opcjonalnie niżej).
@@ -49,6 +50,12 @@ bash scripts/phd-research grep "self-repair" --max 5
 
 # 7) JSON do dalszego przetwarzania
 bash scripts/phd-research search "world models" --json > /tmp/papers.json
+
+# 8) lokalna biblioteka (29 prac; bez internetu)
+bash scripts/phd-research library list --starred
+bash scripts/phd-research library search "Hopfield memory"
+bash scripts/phd-research library search "world model" --theme 3 --json
+bash scripts/phd-research library show alonso2024diffusion
 ```
 
 ## Co dokładnie robi
@@ -112,3 +119,13 @@ bash scripts/gate.sh
 ```
 
 Nowy kod = nowy test (patrz AGENTS.md).
+
+
+## Lokalna biblioteka i Zotero (23.12.2026)
+
+Pełny opis: [literature/library/README.md](../literature/library/README.md).
+
+- 29 prac w 6 tematach, 17 ★; źródło prawdy: `literature/library/references.json`, eksport: `references.bib`, indeks: `index.md`, mapa Zotero: `zotero-map.json`.
+- CLI: `phd-research library list|search|show` (offline).
+- Zotero 11.0: główna kolekcja + 6 podkolekcji + ★ Starred (17); tagi `starred`, `theme:<slug>`; `citationKey` = citekey.
+- Local API (Zotero musi być otwarte): `http://localhost:23119/api/users/0/…`; odczyt bez klucza. Zapis wymaga zgody w oknie Local API Authorization.

@@ -1,10 +1,12 @@
 # Pytanie badawcze
 
-Wersja robocza 0 · 2026-12-23 · do ustalenia z opiekunem.
+Wersja robocza 1 · 2026-12-23 · do ustalenia z opiekunem.
 
 ## Tytuł roboczy
 
-Template-directed self-repair in learned world models: a prion-inspired mechanism for recovering lost layers
+Self-Perpetuating Conformational Memory Networks for Continual Learning
+
+Wcześniejsza wersja tytułu: Template-directed self-repair in learned world models: a prion-inspired mechanism for recovering lost layers.
 
 ## Pytanie główne
 

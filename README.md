@@ -6,6 +6,8 @@ Doktorat z informatyki / data science / AI. Obszar: **world models**. Wątek rob
 **prion-inspired template-directed self-repair** — czy model świata może odbudować
 utraconą funkcję po uszkodzeniu warstw, korzystając z zachowanego „szablonu” wiedzy.
 
+**Tytuł roboczy (23.12.2026):** **Self-Perpetuating Conformational Memory Networks for Continual Learning**.
+
 > To jest workspace, nie publikacja. Wszystkie tezy oznaczaj: **FAKT** (ze źródłem),
 > **HIPOTEZA**, **POMYSŁ**, **DECYZJA**. Nie wymyślaj wyników ani cytatów.
 
@@ -15,11 +17,12 @@ utraconą funkcję po uszkodzeniu warstw, korzystając z zachowanego „szablonu
 2. [docs/research-question.md](docs/research-question.md) — pytanie badawcze i definicja „prion-like”.
 3. [literature/reading-list.md](literature/reading-list.md) — 5 pozycji na start.
 4. [admin/supervisor.md](admin/supervisor.md) — **uzupełnij** dane opiekuna i ustalenia.
+5. [literature/library/index.md](literature/library/index.md) — posegregowana biblioteka: 29 prac, 6 tematów, 17 ★.
 
 
 ## Narzędzia
 
-- [docs/ai-research-toolkit.md](docs/ai-research-toolkit.md) — `phd-research`: arXiv/OpenAlex, notatki, PDF-y.
+- [docs/ai-research-toolkit.md](docs/ai-research-toolkit.md) — `phd-research`: arXiv/OpenAlex, notatki, PDF-y, biblioteka.
 - Szybki start: `bash scripts/phd-research --help`.
 - Skill projektowy: `.agents/skills/phd-research/SKILL.md`.
 
@@ -28,7 +31,7 @@ utraconą funkcję po uszkodzeniu warstw, korzystając z zachowanego „szablonu
 | Katalog | Do czego |
 |---|---|
 | docs/ | pytanie badawcze, analogia prionowa, decyzje, start |
-| literature/ | lista lektur, notatki z prac (notes/_TEMPLATE.md) |
+| literature/ | lista lektur, notatki z prac (notes/_TEMPLATE.md), biblioteka (library/) |
 | meetings/ | notatki ze spotkań (TEMPLATE.md) |
 | journal/ | dziennik postępu |
 | proposal/ | one-pager, później kolejne wersje |

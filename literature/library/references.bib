@@ -1,0 +1,417 @@
+% PhD bibliography — Self-Perpetuating Conformational Memory Networks for Continual Learning
+% Source of truth: references.json (2026-12-23)
+
+@article{mordvintsev2020growing,
+  title = {Growing Neural Cellular Automata},
+  author = {Alexander Mordvintsev and Ettore Randazzo and Eyvind Niklasson and Michael G. Levin},
+  year = {2020},
+  journal = {Distill},
+  volume = {5},
+  number = {2},
+  doi = {10.23915/distill.00023},
+  url = {https://doi.org/10.23915/distill.00023},
+  keywords = {starred, theme:self-organization},
+  abstract = {Training an end-to-end differentiable, self-organising cellular automata model of morphogenesis, able to both grow and regenerate specific patterns.}
+}
+
+@misc{najarro2022hypernca,
+  title = {HyperNCA: Growing Developmental Networks with Neural Cellular Automata},
+  author = {Elias Najarro and Shyam Sudhakaran and Claire Glanois and Sebastian Risi},
+  year = {2022},
+  howpublished = {arXiv preprint},
+  doi = {10.48550/arxiv.2204.11674},
+  eprint = {2204.11674},
+  archivePrefix = {arXiv},
+  url = {https://doi.org/10.48550/arxiv.2204.11674},
+  keywords = {theme:self-organization},
+  abstract = {In contrast to deep reinforcement learning agents, biological neural networks are grown through a self-organized developmental process. Here we propose a new hypernetwork approach to grow artificial neural networks based on neural cellular automata (NCA). Inspired by self-organising systems and information-theoretic approaches to developmental biology, we show that our HyperNCA method can grow neural networks capable of solving common reinforcement learning tasks. Finally, we explore how the same approach can be used to build developmental metamorphosis networks capable of transforming their weights to solve variations of the initial RL task.}
+}
+
+@article{pajouheshgar2025exploring,
+  title = {Exploring the Landscape of Nonequilibrium Memories with Neural Cellular Automata},
+  author = {Ehsan Pajouheshgar and Aditya Bhardwaj and Nathaniel Selub and Ethan Lake},
+  year = {2025},
+  journal = {Physical Review Letters},
+  volume = {136},
+  number = {3},
+  pages = {037102},
+  doi = {10.1103/2f97-49t1},
+  eprint = {2508.15726},
+  archivePrefix = {arXiv},
+  url = {https://doi.org/10.1103/2f97-49t1},
+  note = {arXiv:2508.15726 (2025); Phys. Rev. Lett. 136, 037102 (21 Jan 2026).},
+  keywords = {starred, theme:self-organization},
+  abstract = {We investigate the landscape of many-body memories: families of local nonequilibrium dynamics that retain information about their initial conditions for thermodynamically long timescales, even in the presence of arbitrary perturbations. In two dimensions, the only well-studied memory is Toom's rule. Using a combination of rigorous proofs and machine learning methods, we show that the landscape of 2D memories is in fact quite vast. We discover memories that correct errors in ways qualitatively distinct from Toom's rule, have ordered phases stabilized by fluctuations, and preserve information only in the presence of noise. Taken together, our results show that physical systems can perform robust information storage in many distinct ways, and demonstrate that the physics of many-body memories is richer than previously realized.}
+}
+
+@article{masumori2026structured,
+  title = {Structured Fluctuations and the Information Dynamics of Self-Maintenance in Growing Neural Cellular Automata},
+  author = {Atsushi Masumori and Hiroki Sato and Takashi Ikegami},
+  year = {2026},
+  journal = {Entropy},
+  volume = {28},
+  number = {8},
+  pages = {893},
+  doi = {10.3390/e28080893},
+  eprint = {2607.12403},
+  archivePrefix = {arXiv},
+  url = {https://doi.org/10.3390/e28080893},
+  keywords = {starred, theme:self-organization},
+  abstract = {Growing Neural Cellular Automata (GNCA) are capable of robust self-maintenance and self-repair, yet the internal dynamical mechanisms that support these capabilities remain poorly understood. Here, we investigate the role of internal fluctuations-temporal micro-variability of hidden channel states-in a trained GNCA model, hypothesizing that they constitute a functional component of the dynamics rather than merely residual stochastic noise. We analyzed the trained model through dynamical-systems analysis (low-dimensional embedding and recurrence analysis of collective state trajectories) and information-theoretic analysis (transfer entropy and partial information decomposition), including its response to localized damage and to suppression of small-magnitude updates. These analyses show that internal fluctuations are spatially structured, dynamically coupled to an attracting collective state, and associated with distributed small-magnitude updates that contribute to damage recovery. Damage induces a global deviation in latent state space followed by gradual re-convergence, and suppressing distributed small-magnitude updates associated with baseline fluctuation dynamics outside a permissive radius that encompasses the majority of the cells significantly impairs recovery. Transfer entropy analysis characterizes a spatially differentiated repair response: corrective inward flow near the damage site coexists with outward perturbation propagation at greater distances. Partial information decomposition further suggests a regime shift from synergy-dominant resting computation to redundancy-increased coordination during recovery. These findings indicate that GNCA self-maintenance and self-repair emerge from high-dimensional nonlinear collective dynamics in which internal fluctuations serve as a functional component supporting information flow, coordination, and return toward an attracting recurrent state.}
+}
+
+@misc{paladini2026selfrepairing,
+  title = {Self-Repairing Neural Networks based on Neural Cellular Automata},
+  author = {Tommaso Paladini and Eva Tuba and Luca Mariot},
+  year = {2026},
+  howpublished = {ACANCOS 2026 Workshop (UCNC 2026)},
+  url = {https://lucamariot.org/talk/talk-acancos-2026/},
+  note = {Extended abstract i slajdy; ACANCOS 2026 Workshop (co-located z UCNC 2026), 22 Jun 2026. Brak DOI.},
+  keywords = {theme:self-organization},
+  abstract = {We propose using the Growing Neural Cellular Automata (GNCA) framework to repair neural networks subjected to weight tampering and removal. Each weight of a dense layer is treated as a cell in a two-dimensional grid, and a neural CA is trained to regenerate the weight matrix from localised corruption using only local cell interactions — with no centralised copy of the parameters. Motivated by cybersecurity applications such as adversarial robustness and model extraction defence, we evaluate the approach on a TinyMLP trained on MNIST. The NCA retains 88.8% classification accuracy at 90% weight corruption, while standard baselines approach random guessing. We outline connections to fault-tolerant computation and directions for extension to multi-layer networks and adversarial damage models.}
+}
+
+@inproceedings{ramsauer2020hopfield,
+  title = {Hopfield Networks is All You Need},
+  author = {Hubert Ramsauer and Bernhard Schäfl and Johannes M. Lehner and Philipp Seidl and Michael Widrich and Thomas A. Adler and Lukas Gruber and Markus Holzleitner and Milena Pavlović and Geir Kjetil Sandve and Victor Greiff and David Philip Kreil and Michael Kopp and Günter Klambauer and Johannes Brandstetter and Sepp Hochreiter},
+  year = {2020},
+  booktitle = {International Conference on Learning Representations (ICLR 2021)},
+  doi = {10.48550/arxiv.2008.02217},
+  eprint = {2008.02217},
+  archivePrefix = {arXiv},
+  url = {https://doi.org/10.48550/arxiv.2008.02217},
+  note = {arXiv:2008.02217 (2020); ICLR 2021.},
+  keywords = {starred, theme:associative-memory},
+  abstract = {We introduce a modern Hopfield network with continuous states and a corresponding update rule. The new Hopfield network can store exponentially (with the dimension of the associative space) many patterns, retrieves the pattern with one update, and has exponentially small retrieval errors. It has three types of energy minima (fixed points of the update): (1) global fixed point averaging over all patterns, (2) metastable states averaging over a subset of patterns, and (3) fixed points which store a single pattern. The new update rule is equivalent to the attention mechanism used in transformers. This equivalence enables a characterization of the heads of transformer models. These heads perform in the first layers preferably global averaging and in higher layers partial averaging via metastable states. The new modern Hopfield network can be integrated into deep learning architectures as layers to allow the storage of and access to raw input data, intermediate results, or learned prototypes. These Hopfield layers enable new ways of deep learning, beyond fully-connected, convolutional, or recurrent networks, and provide pooling, memory, association, and attention mechanisms. We demonstrate the broad applicability of the Hopfield layers across various domains. Hopfield layers improved state-of-the-art on three out of four considered multiple instance learning problems as well as on immune repertoire classification with several hundreds of thousands of instances. On the UCI benchmark collections of small classification tasks, where deep learning methods typically struggle, Hopfield layers yielded a new state-of-the-art when compared to different machine learning methods. Finally, Hopfield layers achieved state-of-the-art on two drug design datasets. The implementation is available at: https://github.com/ml-jku/hopfield-layers}
+}
+
+@misc{morad2021graph,
+  title = {Graph Convolutional Memory using Topological Priors},
+  author = {Steven D. Morad and Stephan Liwicki and Ryan Kortvelesy and Roberto Mecca and Amanda Prorok},
+  year = {2021},
+  howpublished = {arXiv preprint},
+  doi = {10.48550/arxiv.2106.14117},
+  eprint = {2106.14117},
+  archivePrefix = {arXiv},
+  url = {https://doi.org/10.48550/arxiv.2106.14117},
+  keywords = {starred, theme:associative-memory},
+  abstract = {Solving partially-observable Markov decision processes (POMDPs) is critical when applying reinforcement learning to real-world problems, where agents have an incomplete view of the world. We present graph convolutional memory (GCM), the first hybrid memory model for solving POMDPs using reinforcement learning. GCM uses either human-defined or data-driven topological priors to form graph neighborhoods, combining them into a larger network topology using dynamic programming. We query the graph using graph convolution, coalescing relevant memories into a context-dependent belief. When used without human priors, GCM performs similarly to state-of-the-art methods. When used with human priors, GCM outperforms these methods on control, memorization, and navigation tasks while using significantly fewer parameters.}
+}
+
+@article{kossio2021drifting,
+  title = {Drifting assemblies for persistent memory: Neuron transitions and unsupervised compensation},
+  author = {Yaroslav Felipe Kalle Kossio and Sven Goedeke and Christian Klos and Raoul-Martin Memmesheimer},
+  year = {2021},
+  journal = {Proceedings of the National Academy of Sciences},
+  volume = {118},
+  number = {46},
+  pages = {e2023832118},
+  doi = {10.1073/pnas.2023832118},
+  url = {https://doi.org/10.1073/pnas.2023832118},
+  keywords = {starred, theme:associative-memory},
+  abstract = {Change is ubiquitous in living beings. In particular, the connectome and neural representations can change. Nevertheless, behaviors and memories often persist over long times. In a standard model, associative memories are represented by assemblies of strongly interconnected neurons. For faithful storage these assemblies are assumed to consist of the same neurons over time. Here we propose a contrasting memory model with complete temporal remodeling of assemblies, based on experimentally observed changes of synapses and neural representations. The assemblies drift freely as noisy autonomous network activity and spontaneous synaptic turnover induce neuron exchange. The gradual exchange allows activity-dependent and homeostatic plasticity to conserve the representational structure and keep inputs, outputs, and assemblies consistent. This leads to persistent memory. Our findings explain recent experimental results on temporal evolution of fear memory representations and suggest that memory systems need to be understood in their completeness as individual parts may constantly change.}
+}
+
+@article{pang2025nonhebbian,
+  title = {A non-Hebbian code for episodic memory},
+  author = {Rich Pang and Stefano Recanatesi},
+  year = {2025},
+  journal = {Science Advances},
+  volume = {11},
+  number = {8},
+  pages = {eado4112},
+  doi = {10.1126/sciadv.ado4112},
+  url = {https://doi.org/10.1126/sciadv.ado4112},
+  keywords = {starred, theme:associative-memory},
+  abstract = {Hebbian plasticity has long dominated neurobiological models of memory formation. Yet, plasticity rules operating on one-shot episodic memory timescales rarely depend on both pre- and postsynaptic spiking, challenging Hebbian theory in this crucial regime. Here, we present an episodic memory model governed by a simpler rule depending only on presynaptic activity. We show that this rule, capitalizing on high-dimensional neural activity with restricted transitions, naturally stores episodes as paths through complex state spaces like those underlying a world model. The resulting memory traces, which we term path vectors, are highly expressive and decodable with an odor-tracking algorithm. We show that path vectors are robust alternatives to Hebbian traces, support one-shot sequential and associative recall, along with policy learning, and shed light on specific hippocampal plasticity rules. Thus, non-Hebbian plasticity is sufficient for flexible memory and learning and well-suited to encode episodes and policies as paths through a world model.}
+}
+
+@misc{prorokovic2026online,
+  title = {Online Task Adaptation through Learned Local Plasticity},
+  author = {Krsto Proroković},
+  year = {2026},
+  howpublished = {arXiv preprint},
+  doi = {10.48550/arxiv.2609.29281},
+  eprint = {2609.29281},
+  archivePrefix = {arXiv},
+  url = {https://doi.org/10.48550/arxiv.2609.29281},
+  note = {arXiv:2609.29281; wcześniejszy tytuł: Online Task Adaptation via Self-Organisation; najnowsza wersja 19 Dec 2026.},
+  keywords = {starred, theme:associative-memory},
+  abstract = {We investigate whether neural networks can learn to adapt to new tasks through local plasticity. We propose a Neural Cellular Automaton in which locally interacting recurrent cells maintain fast associative memories alongside their hidden states. Each cell reads from its memory using keys derived from input features and, after observing a target, generates values to be written using its recurrent state and local prediction error. The memories are updated incrementally using recursive least squares, with accumulated key covariance regulating subsequent updates. The cost of these updates is independent of the number of recurrent steps. The recurrent dynamics and the memory read and write mechanisms are learned through prequential meta-training, after which adaptation modifies only the associative memories. On held-out CIFAR-100 superclasses, after a single pass over the support data, the proposed method achieves accuracy comparable to an independently meta-trained baseline that adapts the same memories using covariance-preconditioned gradient descent. Because the method requires no backpropagation during adaptation and no second-order derivatives during meta-training, it roughly halves meta-training time and memory and uses about a quarter of the memory during adaptation. Its accuracy also remains stable across a wide range of adaptation batch sizes. These results demonstrate the potential of learned local plasticity for efficient online task adaptation.}
+}
+
+@inproceedings{zhang2020world,
+  title = {World Model as a Graph: Learning Latent Landmarks for Planning},
+  author = {Lunjun Zhang and Ge Yang and Bradly C. Stadie},
+  year = {2020},
+  booktitle = {International Conference on Machine Learning (ICML 2021)},
+  pages = {12611--12620},
+  doi = {10.48550/arxiv.2011.12491},
+  eprint = {2011.12491},
+  archivePrefix = {arXiv},
+  url = {https://doi.org/10.48550/arxiv.2011.12491},
+  note = {arXiv:2011.12491 (2020); ICML 2021.},
+  keywords = {theme:world-models},
+  abstract = {Planning - the ability to analyze the structure of a problem in the large and decompose it into interrelated subproblems - is a hallmark of human intelligence. While deep reinforcement learning (RL) has shown great promise for solving relatively straightforward control tasks, it remains an open problem how to best incorporate planning into existing deep RL paradigms to handle increasingly complex environments. One prominent framework, Model-Based RL, learns a world model and plans using step-by-step virtual rollouts. This type of world model quickly diverges from reality when the planning horizon increases, thus struggling at long-horizon planning. How can we learn world models that endow agents with the ability to do temporally extended reasoning? In this work, we propose to learn graph-structured world models composed of sparse, multi-step transitions. We devise a novel algorithm to learn latent landmarks that are scattered (in terms of reachability) across the goal space as the nodes on the graph. In this same graph, the edges are the reachability estimates distilled from Q-functions. On a variety of high-dimensional continuous control tasks ranging from robotic manipulation to navigation, we demonstrate that our method, named L3P, significantly outperforms prior work, and is oftentimes the only method capable of leveraging both the robustness of model-free RL and generalization of graph-search algorithms. We believe our work is an important step towards scalable planning in reinforcement learning.}
+}
+
+@inproceedings{seo2022masked,
+  title = {Masked World Models for Visual Control},
+  author = {Younggyo Seo and Danijar Hafner and Hao Liu and Fangchen Liu and Stephen James and Kimin Lee and Pieter Abbeel},
+  year = {2022},
+  booktitle = {Conference on Robot Learning (CoRL 2022)},
+  pages = {1332--1344},
+  doi = {10.48550/arxiv.2206.14244},
+  eprint = {2206.14244},
+  archivePrefix = {arXiv},
+  url = {https://doi.org/10.48550/arxiv.2206.14244},
+  note = {arXiv:2206.14244 (2022); CoRL 2022 (OpenAlex: rok proceedings 2023).},
+  keywords = {theme:world-models},
+  abstract = {Visual model-based reinforcement learning (RL) has the potential to enable sample-efficient robot learning from visual observations. Yet the current approaches typically train a single model end-to-end for learning both visual representations and dynamics, making it difficult to accurately model the interaction between robots and small objects. In this work, we introduce a visual model-based RL framework that decouples visual representation learning and dynamics learning. Specifically, we train an autoencoder with convolutional layers and vision transformers (ViT) to reconstruct pixels given masked convolutional features, and learn a latent dynamics model that operates on the representations from the autoencoder. Moreover, to encode task-relevant information, we introduce an auxiliary reward prediction objective for the autoencoder. We continually update both autoencoder and dynamics model using online samples collected from environment interaction. We demonstrate that our decoupling approach achieves state-of-the-art performance on a variety of visual robotic tasks from Meta-world and RLBench, e.g., we achieve 81.7% success rate on 50 visual robotic manipulation tasks from Meta-world, while the baseline achieves 67.9%. Code is available on the project website: https://sites.google.com/view/mwm-rl.}
+}
+
+@inproceedings{sun2024learning,
+  title = {Learning Latent Dynamic Robust Representations for World Models},
+  author = {Ruixiang Sun and Hongyu Zang and Xin Li and Riashat Islam},
+  year = {2024},
+  booktitle = {International Conference on Machine Learning (ICML 2024)},
+  pages = {47234--47260},
+  doi = {10.48550/arxiv.2405.06263},
+  eprint = {2405.06263},
+  archivePrefix = {arXiv},
+  url = {https://doi.org/10.48550/arxiv.2405.06263},
+  keywords = {theme:world-models},
+  abstract = {Visual Model-Based Reinforcement Learning (MBRL) promises to encapsulate agent's knowledge about the underlying dynamics of the environment, enabling learning a world model as a useful planner. However, top MBRL agents such as Dreamer often struggle with visual pixel-based inputs in the presence of exogenous or irrelevant noise in the observation space, due to failure to capture task-specific features while filtering out irrelevant spatio-temporal details. To tackle this problem, we apply a spatio-temporal masking strategy, a bisimulation principle, combined with latent reconstruction, to capture endogenous task-specific aspects of the environment for world models, effectively eliminating non-essential information. Joint training of representations, dynamics, and policy often leads to instabilities. To further address this issue, we develop a Hybrid Recurrent State-Space Model (HRSSM) structure, enhancing state representation robustness for effective policy learning. Our empirical evaluation demonstrates significant performance improvements over existing methods in a range of visually complex control tasks such as Maniskill \citegu2023maniskill2 with exogenous distractors from the Matterport environment. Our code is avaliable at https://github.com/bit1029public/HRSSM.}
+}
+
+@inproceedings{malato2025zeroshot,
+  title = {Zero-shot World Models via Search in Memory},
+  author = {Federico Malato and Ville Hautamäki},
+  year = {2025},
+  booktitle = {Advances in Neural Information Processing Systems 38 (NeurIPS 2025)},
+  volume = {38},
+  pages = {164957--164989},
+  doi = {10.52202/085713-4969},
+  eprint = {2510.16123},
+  archivePrefix = {arXiv},
+  url = {https://doi.org/10.52202/085713-4969},
+  note = {NeurIPS 2025; arXiv:2510.16123.},
+  keywords = {starred, theme:world-models},
+  abstract = {World Models have vastly permeated the field of Reinforcement Learning. Their ability to model the transition dynamics of an environment have greatly improved sample efficiency in online RL. Among them, the most notorious example is Dreamer, a model that learns to act in a diverse set of image-based environments. In this paper, we leverage similarity search and stochastic representations to approximate a world model without a training procedure. We establish a comparison with PlaNet, a well-established world model of the Dreamer family. We evaluate the models on the quality of latent reconstruction and on the perceived similarity of the reconstructed image, on both next-step and long horizon dynamics prediction. The results of our study demonstrate that a search-based world model is comparable to a training based one in both cases. Notably, our model show stronger performance in long-horizon prediction with respect to the baseline on a range of visually different environments.}
+}
+
+@misc{yang2026worldasgraph,
+  title = {World-as-Graph: Relational World Modeling Through Latent Space Graphs},
+  author = {Yaqi Yang and Shuo Huang and Yujin Huang and Fucai Ke and Jiatong Han and Xin Zheng},
+  year = {2026},
+  howpublished = {arXiv preprint},
+  doi = {10.48550/arxiv.2609.38927},
+  eprint = {2609.38927},
+  archivePrefix = {arXiv},
+  url = {https://doi.org/10.48550/arxiv.2609.38927},
+  keywords = {starred, theme:world-models},
+  abstract = {World models aim to learn representations of real-world environments and predict their future evolution. Recent object-centric world models have made expressive progress by representing visual scenes as sets of object-level latent states, but object-object relations are often captured only implicitly, which limits explicit relational and temporal structure modeling and object-centric dynamic memory modeling. To address such challenges, we propose World-As-Graph (WAG), a graph-based object-centric world model that introduces relational inductive bias into JEPA-style predictive representation learning. The proposed WAG contains two main modules: (1) Relation-aware structure induction, which constructs time-varying latent graphs from object-centric slots and designs relation-aware object masking policies to guide relational object representation learning in latent space; (2) Object-centric memory transition, which maintains and updates object-level dynamic states by combining relational information from neighboring objects with historical memory, enabling effective autoregressive future prediction. Extensive experiments on both visual reasoning and robotic manipulation tasks could demonstrate the superior performance of our proposed WAG.}
+}
+
+@misc{sun2026memwm,
+  title = {MemWM: Associative Memory-Enhanced Latent World Models for Long-Horizon Planning},
+  author = {Yuwei Sun and Siyu Zhu},
+  year = {2026},
+  howpublished = {arXiv preprint},
+  doi = {10.48550/arxiv.2610.19683},
+  eprint = {2610.19683},
+  archivePrefix = {arXiv},
+  url = {https://doi.org/10.48550/arxiv.2610.19683},
+  keywords = {theme:world-models},
+  abstract = {World models trained via latent dynamics offer a scalable path for embodied planning, yet existing methods suffer from representational collapse, computational overhead, and limited long-horizon capability. We introduce Memory World Model (MemWM), an associative memory-enhanced latent world model that augments JEPA-style prediction with a content-addressable memory bank. MemWM learns high-level historical representations directly from observations and leverages them to condition predictions via adaptive layer normalization, complementing low-level action-conditioned dynamics within a shared latent space. To prevent memory slots from collapsing into identical representations, we propose two complementary losses that encourage structural diversity across slots and balanced utilization across timesteps. On PushT, TwoRoom, Reacher, and OGBCube, MemWM attains an average success rate of 89.9%, matching DINO-WM (89.3%) while using roughly 4$\times$ fewer trainable parameters and no pretrained encoder, and improving over LeWM by 4.1%. Additionally, we extend the horizon to 50 timesteps, double the 25 timesteps of the original evaluation, demonstrating MemWM's robustness to long-horizon generalization.}
+}
+
+@article{heinrich2011protein,
+  title = {Protein-only mechanism induces self-perpetuating changes in the activity of neuronal Aplysia cytoplasmic polyadenylation element binding protein (CPEB)},
+  author = {Sven U. Heinrich and Susan Lee Lindquist},
+  year = {2011},
+  journal = {Proceedings of the National Academy of Sciences},
+  volume = {108},
+  number = {7},
+  pages = {2999--3004},
+  doi = {10.1073/pnas.1019368108},
+  url = {https://doi.org/10.1073/pnas.1019368108},
+  keywords = {starred, theme:biological-computing},
+  abstract = {Neuronal cytoplasmic polyadenylation element binding protein (CPEB) plays a critical role in maintaining the functional and morphological long-lasting synaptic changes that underlie learning and memory. It can undergo a prion switch, but it remains unclear if this self-templating change in protein conformation is alone sufficient to create a stable change in CPEB activity: a robust "protein-only" biochemical memory. To investigate, we take advantage of yeast cells wherein the neuronal CPEB of Aplysia is expressed in the absence of any neuronal factors and can stably adopt either an active or an inactive state. Reminiscent of well-characterized yeast prions, we find that CPEB can adopt several distinct activity states or "strains." These states are acquired at a much higher spontaneous rate than is typical of yeast prions, but they are extremely stable--perpetuating for years--and have all of the non-Mendelian genetic characteristics of bona fide yeast prions. CPEB levels are too low to allow direct physical characterization, but CPEB strains convert a fusion protein, which shares only the prion-like domain of CPEB, into amyloid in a strain-specific manner. Lysates of CPEB strains seed the purified prion domain to adopt the amyloid conformation with strain-specific efficiencies. Amyloid conformers generated by spontaneous assembly of the purified prion domain (and a more biochemically tractable derivative) transformed cells with inactive CPEB into the full range of distinct CPEB strains. Thus, CPEB employs a prion mechanism to create stable, finely tuned self-perpetuating biochemical memories. These biochemical memories might be used in the local homeostatic maintenance of long-term learning-related changes in synaptic morphology and function.}
+}
+
+@article{chaudhuri2016computational,
+  title = {Computational principles of memory},
+  author = {Rishidev Chaudhuri and Ila Rani Fiete},
+  year = {2016},
+  journal = {Nature Neuroscience},
+  volume = {19},
+  number = {3},
+  pages = {394--403},
+  doi = {10.1038/nn.4237},
+  url = {https://doi.org/10.1038/nn.4237},
+  keywords = {starred, theme:biological-computing},
+  abstract = {The ability to store and later use information is essential for a variety of adaptive behaviors, including integration, learning, generalization, prediction and inference. In this Review, we survey theoretical principles that can allow the brain to construct persistent states for memory. We identify requirements that a memory system must satisfy and analyze existing models and hypothesized biological substrates in light of these requirements. We also highlight open questions, theoretical puzzles and problems shared with computer science and information theory.}
+}
+
+@article{benna2016computational,
+  title = {Computational principles of synaptic memory consolidation},
+  author = {Marcus K. Benna and Stefano Fusi},
+  year = {2016},
+  journal = {Nature Neuroscience},
+  volume = {19},
+  number = {12},
+  pages = {1697--1706},
+  doi = {10.1038/nn.4401},
+  eprint = {1507.07580},
+  archivePrefix = {arXiv},
+  url = {https://doi.org/10.1038/nn.4401},
+  keywords = {starred, theme:biological-computing},
+  abstract = {Memories are stored and retained through complex, coupled processes operating on multiple timescales. To understand the computational principles behind these intricate networks of interactions, we construct a broad class of synaptic models that efficiently harness biological complexity to preserve numerous memories by protecting them against the adverse effects of overwriting. The memory capacity scales almost linearly with the number of synapses, which is a substantial improvement over the square root scaling of previous models. This was achieved by combining multiple dynamical processes that initially store memories in fast variables and then progressively transfer them to slower variables. Notably, the interactions between fast and slow variables are bidirectional. The proposed models are robust to parameter perturbations and can explain several properties of biological memory, including delayed expression of synaptic modifications, metaplasticity, and spacing effects.}
+}
+
+@article{gershman2017computational,
+  title = {The computational nature of memory modification},
+  author = {Samuel Joseph Gershman and Marie‐H. Monfils and Kenneth A. Norman and Yael Niv},
+  year = {2017},
+  journal = {eLife},
+  volume = {6},
+  pages = {e23763},
+  doi = {10.7554/elife.23763},
+  url = {https://doi.org/10.7554/elife.23763},
+  keywords = {theme:biological-computing},
+  abstract = {Retrieving a memory can modify its influence on subsequent behavior. We develop a computational theory of memory modification, according to which modification of a memory trace occurs through classical associative learning, but which memory trace is eligible for modification depends on a structure learning mechanism that discovers the units of association by segmenting the stream of experience into statistically distinct clusters (latent causes). New memories are formed when the structure learning mechanism infers that a new latent cause underlies current sensory observations. By the same token, old memories are modified when old and new sensory observations are inferred to have been generated by the same latent cause. We derive this framework from probabilistic principles, and present a computational implementation. Simulations demonstrate that our model can reproduce the major experimental findings from studies of memory modification in the Pavlovian conditioning literature.}
+}
+
+@article{csermely2020learning,
+  title = {Learning of Signaling Networks: Molecular Mechanisms},
+  author = {Péter Csermely and Nina Kunšič and Péter Mendik and Márk Kerestély and Teodóra Faragó and Dániel V. Veres and Péter Tompa},
+  year = {2020},
+  journal = {Trends in Biochemical Sciences},
+  volume = {45},
+  number = {4},
+  pages = {284--294},
+  doi = {10.1016/j.tibs.2019.12.005},
+  eprint = {2001.11679},
+  archivePrefix = {arXiv},
+  url = {https://doi.org/10.1016/j.tibs.2019.12.005},
+  keywords = {starred, theme:biological-computing},
+  abstract = {Molecular processes of neuronal learning have been well described. However, learning mechanisms of non-neuronal cells are not yet fully understood at the molecular level. Here, we discuss molecular mechanisms of cellular learning, including conformational memory of intrinsically disordered proteins (IDPs) and prions, signaling cascades, protein translocation, RNAs [miRNA and long noncoding RNA (lncRNA)], and chromatin memory. We hypothesize that these processes constitute the learning of signaling networks and correspond to a generalized Hebbian learning process of single, non-neuronal cells, and we discuss how cellular learning may open novel directions in drug design and inspire new artificial intelligence methods.}
+}
+
+@article{hervas2020cryoem,
+  title = {Cryo-EM structure of a neuronal functional amyloid implicated in memory persistence in Drosophila},
+  author = {Rubén Hervás and Michael J. Rau and Younshim Park and Wenjuan Zhang and Alexey G. Murzin and James A. J. Fitzpatrick and Sjors H. W. Scheres and Kausik Si},
+  year = {2020},
+  journal = {Science},
+  volume = {367},
+  number = {6483},
+  pages = {1230--1234},
+  doi = {10.1126/science.aba3526},
+  url = {https://doi.org/10.1126/science.aba3526},
+  keywords = {starred, theme:biological-computing},
+  abstract = {How long-lived memories withstand molecular turnover is a fundamental question. Aggregates of a prion-like RNA-binding protein, cytoplasmic polyadenylation element-binding (CPEB) protein, is a putative substrate of long-lasting memories. We isolated aggregated Drosophila CPEB, Orb2, from adult heads and determined its activity and atomic structure, at 2.6-angstrom resolution, using cryo-electron microscopy. Orb2 formed ~75-nanometer-long threefold-symmetric amyloid filaments. Filament formation transformed Orb2 from a translation repressor to an activator and "seed" for further translationally active aggregation. The 31-amino acid protofilament core adopted a cross-β unit with a single hydrophilic hairpin stabilized through interdigitated glutamine packing. Unlike the hydrophobic core of pathogenic amyloids, the hydrophilic core of Orb2 filaments suggests how some neuronal amyloids could be a stable yet regulatable substrate of memory.}
+}
+
+@article{saighi2025autonomous,
+  title = {Autonomous retrieval for continuous learning in associative memory networks},
+  author = {Paul Saighi and Marcelo J. Rozenberg},
+  year = {2025},
+  journal = {Frontiers in Computational Neuroscience},
+  volume = {19},
+  pages = {1655701},
+  doi = {10.3389/fncom.2025.1655701},
+  url = {https://doi.org/10.3389/fncom.2025.1655701},
+  keywords = {starred, theme:biological-computing},
+  abstract = {The brain's faculty to assimilate and retain information, continually updating its memory while limiting the loss of valuable past knowledge, remains largely a mystery. We address this challenge related to continuous learning in the context of associative memory networks, where the sequential storage of correlated patterns typically requires non-local learning rules or external memory systems. Our work demonstrates how incorporating biologically inspired inhibitory plasticity enables networks to autonomously explore their attractor landscape. The algorithm presented here allows for the autonomous retrieval of stored patterns, enabling the progressive incorporation of correlated memories. This mechanism is reminiscent of memory consolidation during sleep-like states in the mammalian central nervous system. The resulting framework provides insights into how neural circuits might maintain memories through purely local interactions and takes a step forward toward a more biologically plausible mechanism for memory rehearsal and continuous learning.}
+}
+
+@article{gross2008adaptive,
+  title = {Adaptive coevolutionary networks: a review},
+  author = {Thilo Gross and Bernd Blasius},
+  year = {2008},
+  journal = {Journal of the Royal Society Interface},
+  volume = {5},
+  number = {20},
+  pages = {259--271},
+  doi = {10.1098/rsif.2007.1229},
+  eprint = {0709.1858},
+  archivePrefix = {arXiv},
+  url = {https://doi.org/10.1098/rsif.2007.1229},
+  note = {J. R. Soc. Interface 5(20):259–271 (2008); arXiv:0709.1858.},
+  keywords = {starred, theme:adaptive-networks},
+  abstract = {Adaptive networks appear in many biological applications. They combine topological evolution of the network with dynamics in the network nodes. Recently, the dynamics of adaptive networks has been investigated in a number of parallel studies from different fields, ranging from genomics to game theory. Here we review these recent developments and show that they can be viewed from a unique angle. We demonstrate that all these studies are characterized by common themes, most prominently: complex dynamics and robust topological self-organization based on simple local rules.}
+}
+
+@article{nassar2019statistical,
+  title = {Statistical context dictates the relationship between feedback-related EEG signals and learning},
+  author = {Matthew R. Nassar and Rasmus Bruckner and Michael J. Frank},
+  year = {2019},
+  journal = {eLife},
+  volume = {8},
+  pages = {e46975},
+  doi = {10.7554/elife.46975},
+  url = {https://doi.org/10.7554/elife.46975},
+  keywords = {theme:adaptive-networks},
+  abstract = {Learning should be adjusted according to the surprise associated with observed outcomes but calibrated according to statistical context. For example, when occasional changepoints are expected, surprising outcomes should be weighted heavily to speed learning. In contrast, when uninformative outliers are expected to occur occasionally, surprising outcomes should be less influential. Here we dissociate surprising outcomes from the degree to which they demand learning using a predictive inference task and computational modeling. We show that the P300, a stimulus-locked electrophysiological response previously associated with adjustments in learning behavior, does so conditionally on the source of surprise. Larger P300 signals predicted greater learning in a changing context, but less learning in a context where surprise was indicative of a one-off outlier (oddball). Our results suggest that the P300 provides a surprise signal that is interpreted by downstream learning processes differentially according to statistical context in order to appropriately calibrate learning across complex environments.}
+}
+
+@article{razmi2022adaptive,
+  title = {Adaptive Learning through Temporal Dynamics of State Representation},
+  author = {Niloufar Razmi and Matthew R. Nassar},
+  year = {2022},
+  journal = {Journal of Neuroscience},
+  volume = {42},
+  number = {12},
+  pages = {2524--2538},
+  doi = {10.1523/jneurosci.0387-21.2022},
+  url = {https://doi.org/10.1523/jneurosci.0387-21.2022},
+  keywords = {theme:adaptive-networks},
+  abstract = {People adjust their learning rate rationally according to local environmental statistics and calibrate such adjustments based on the broader statistical context. To date, no theory has captured the observed range of adaptive learning behaviors or the complexity of its neural correlates. Here, we attempt to do so using a neural network model that learns to map an internal context representation onto a behavioral response via supervised learning. The network shifts its internal context on receiving supervised signals that are mismatched to its output, thereby changing the "state" to which feedback is associated. A key feature of the model is that such state transitions can either increase learning or decrease learning depending on the duration over which the new state is maintained. Sustained state transitions that occur after changepoints facilitate faster learning and mimic network reset phenomena observed in the brain during rapid learning. In contrast, state transitions after one-off outlier events are short lived, thereby limiting the impact of outlying observations on future behavior. State transitions in our model provide the first mechanistic interpretation for bidirectional learning signals, such as the P300, that relate to learning differentially according to the source of surprising events and may also shed light on discrepant observations regarding the relationship between transient pupil dilations and learning. Together, our results demonstrate that dynamic latent state representations can afford normative inference and provide a coherent framework for understanding neural signatures of adaptive learning across different statistical environments. SIGNIFICANCE STATEMENT How humans adjust their sensitivity to new information in a changing world has remained largely an open question. Bridging insights from normative accounts of adaptive learning and theories of latent state representation, here we propose a feedforward neural network model that adjusts its learning rate online by controlling the speed of transitioning its internal state representations. Our model proposes a mechanistic framework for explaining learning under different statistical contexts, explains previously observed behavior and brain signals, and makes testable predictions for future experimental studies.}
+}
+
+@article{bakst2023experiencedriven,
+  title = {Experience-driven recalibration of learning from surprising events},
+  author = {Leah Bakst and Joseph T. McGuire},
+  year = {2023},
+  journal = {Cognition},
+  volume = {232},
+  pages = {105343},
+  doi = {10.1016/j.cognition.2022.105343},
+  url = {https://doi.org/10.1016/j.cognition.2022.105343},
+  note = {Cognition 232 (2023) 105343; online 5 Dec 2022.},
+  keywords = {theme:adaptive-networks},
+  abstract = {Different environments favor different patterns of adaptive learning. A surprising event that in one context would accelerate belief updating might, in another context, be downweighted as a meaningless outlier. Here, we investigated whether people would spontaneously regulate the influence of surprise on learning in response to event-by-event experiential feedback. Across two experiments, we examined whether participants performing a perceptual judgment task under spatial uncertainty (n = 29, n = 63) adapted their patterns of predictive gaze according to the informativeness or uninformativeness of surprising events in their current environment. Uninstructed predictive eye movements exhibited a form of metalearning in which surprise came to modulate event-by-event learning rates in opposite directions across contexts. Participants later appropriately readjusted their patterns of adaptive learning when the statistics of the environment underwent an unsignaled reversal. Although significant adjustments occurred in both directions, performance was consistently superior in environments in which surprising events reflected meaningful change, potentially reflecting a bias towards interpreting surprise as informative and/or difficulty ignoring salient outliers. Our results provide evidence for spontaneous, context-appropriate recalibration of the role of surprise in adaptive learning.}
+}
+
+@inproceedings{hafner2019learning,
+  title = {Learning Latent Dynamics for Planning from Pixels},
+  author = {Danijar Hafner and Timothy P. Lillicrap and Ian Fischer and Ruben Villegas and David Ha and Honglak Lee and James C. Davidson},
+  year = {2019},
+  booktitle = {International Conference on Machine Learning (ICML 2019)},
+  pages = {2555--2565},
+  doi = {10.48550/arxiv.1811.04551},
+  eprint = {1811.04551},
+  archivePrefix = {arXiv},
+  url = {https://doi.org/10.48550/arxiv.1811.04551},
+  note = {arXiv:1811.04551 (2018); ICML 2019.},
+  keywords = {theme:rssm-diamond},
+  abstract = {Planning has been very successful for control tasks with known environment dynamics. To leverage planning in unknown environments, the agent needs to learn the dynamics from interactions with the world. However, learning dynamics models that are accurate enough for planning has been a long-standing challenge, especially in image-based domains. We propose the Deep Planning Network (PlaNet), a purely model-based agent that learns the environment dynamics from images and chooses actions through fast online planning in latent space. To achieve high performance, the dynamics model must accurately predict the rewards ahead for multiple time steps. We approach this using a latent dynamics model with both deterministic and stochastic transition components. Moreover, we propose a multi-step variational inference objective that we name latent overshooting. Using only pixel observations, our agent solves continuous control tasks with contact dynamics, partial observability, and sparse rewards, which exceed the difficulty of tasks that were previously solved by planning with learned models. PlaNet uses substantially fewer episodes and reaches final performance close to and sometimes higher than strong model-free algorithms.}
+}
+
+@inproceedings{alonso2024diffusion,
+  title = {Diffusion for World Modeling: Visual Details Matter in Atari},
+  author = {Eloi Alonso and Adam Jelley and Vincent Micheli and Anssi Kanervisto and Amos J. Storkey and Tim Pearce and François Fleuret},
+  year = {2024},
+  booktitle = {Advances in Neural Information Processing Systems 37 (NeurIPS 2024)},
+  volume = {37},
+  pages = {58757--58791},
+  doi = {10.52202/079017-1873},
+  eprint = {2405.12399},
+  archivePrefix = {arXiv},
+  url = {https://doi.org/10.52202/079017-1873},
+  note = {NeurIPS 2024 Spotlight; arXiv:2405.12399.},
+  keywords = {theme:rssm-diamond},
+  abstract = {World models constitute a promising approach for training reinforcement learning agents in a safe and sample-efficient manner. Recent world models predominantly operate on sequences of discrete latent variables to model environment dynamics. However, this compression into a compact discrete representation may ignore visual details that are important for reinforcement learning. Concurrently, diffusion models have become a dominant approach for image generation, challenging well-established methods modeling discrete latents. Motivated by this paradigm shift, we introduce DIAMOND (DIffusion As a Model Of eNvironment Dreams), a reinforcement learning agent trained in a diffusion world model. We analyze the key design choices that are required to make diffusion suitable for world modeling, and demonstrate how improved visual details can lead to improved agent performance. DIAMOND achieves a mean human normalized score of 1.46 on the competitive Atari 100k benchmark; a new best for agents trained entirely within a world model. We further demonstrate that DIAMOND's diffusion world model can stand alone as an interactive neural game engine by training on static Counter-Strike: Global Offensive gameplay. To foster future research on diffusion for world modeling, we release our code, agents, videos and playable world models at https://diamond-wm.github.io.}
+}
+

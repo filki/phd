@@ -7,6 +7,8 @@ Stan: 2026-12-23 · nowy workspace
 - Doktorat: informatyka / data science / AI.
 - Kierunek: world models. Punkt wyjścia: linia RSSM/Dreamer oraz DIAMOND.
 - Pomysł roboczy: model świata inspirowany prionami, który po uszkodzeniu warstw odbudowuje wiedzę.
+- Tytuł roboczy (23.12.2026): **Self-Perpetuating Conformational Memory Networks for Continual Learning**.
+- Biblioteka: [literature/library/index.md](../literature/library/index.md) — 29 prac, 6 tematów, 17 ★ (Zotero 11 + JSON/BibTeX).
 - Opiekun: masz go — uzupełnij [admin/supervisor.md](../admin/supervisor.md).
 - Narzędzia: [docs/ai-research-toolkit.md](ai-research-toolkit.md) — uruchom bash scripts/phd-research --help.
 

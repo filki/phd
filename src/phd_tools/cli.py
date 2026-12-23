@@ -7,7 +7,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from . import arxiv_client, notes, openalex_client, pdf
+from . import arxiv_client, library, notes, openalex_client, pdf
 from .models import Paper
 from .net import NetworkError
 
@@ -171,10 +171,93 @@ def cmd_grep(args: argparse.Namespace) -> int:
     return 0
 
 
+
+def _library_theme_labels(data: dict, ids: list[int]) -> str:
+    by_id = {theme.get("id"): theme.get("title", "") for theme in data.get("themes", [])}
+    return ", ".join(by_id.get(theme_id, str(theme_id)) for theme_id in ids)
+
+
+def _print_library_compact(item: dict) -> None:
+    star = "★ " if item.get("starred") else "  "
+    authors = item.get("authors") or []
+    first = authors[0] if authors else "(brak autora)"
+    if len(authors) > 1:
+        first += " et al."
+    print(f"{star}[{item.get('year', '????')}] {item.get('title', '')} — {first}")
+    print(
+        f"   {item.get('citekey')} | {item.get('venue_short') or item.get('venue', '')}"
+        f" | DOI: {item.get('doi') or '—'} | arXiv: {item.get('arxiv_id') or '—'}"
+    )
+
+
+def cmd_library_list(args: argparse.Namespace) -> int:
+    data = library.load_library()
+    items = library.filter_items(data["items"], theme=args.theme, starred_only=args.starred)
+    if args.json:
+        print(json.dumps(items, ensure_ascii=False, indent=2))
+        return 0
+    print(
+        f"Biblioteka: {len(items)} pozycji"
+        f" · {sum(bool(item.get('starred')) for item in items)} ★"
+    )
+    if args.theme is not None:
+        for item in items:
+            _print_library_compact(item)
+        return 0
+    for theme in data.get("themes", []):
+        group = [item for item in items if theme.get("id") in item.get("themes", [])]
+        if not group:
+            continue
+        print(f"\n## {theme.get('id')}. {theme.get('title')}  ({len(group)})")
+        for item in group:
+            _print_library_compact(item)
+    return 0
+
+
+def cmd_library_search(args: argparse.Namespace) -> int:
+    data = library.load_library()
+    query = " ".join(args.query)
+    items = library.search_items(
+        data["items"], query, theme=args.theme, starred_only=args.starred
+    )[: args.limit]
+    if args.json:
+        print(json.dumps(items, ensure_ascii=False, indent=2))
+        return 0
+    print(f"Wyniki: {len(items)}")
+    for item in items:
+        _print_library_compact(item)
+    return 0
+
+
+def cmd_library_show(args: argparse.Namespace) -> int:
+    data = library.load_library()
+    item = library.find_by_citekey(data["items"], args.citekey)
+    if item is None:
+        raise ValueError(f"Nie ma citekey {args.citekey!r} w bibliotece.")
+    if args.json:
+        print(json.dumps(item, ensure_ascii=False, indent=2))
+        return 0
+    print(f"# {item.get('title', '')}")
+    print(f"Autorzy: {', '.join(item.get('authors') or []) or '—'}")
+    print(f"Rok: {item.get('year', '')} (published_year: {item.get('published_year', '')})")
+    print(f"Venue: {item.get('venue', '')}")
+    print(f"DOI: {item.get('doi') or '—'}")
+    print(f"arXiv: {item.get('arxiv_id') or '—'}")
+    print(f"URL: {item.get('url') or '—'}")
+    print(f"Citekey: {item.get('citekey', '')}")
+    print(f"Tematy: {_library_theme_labels(data, item.get('themes', []))}")
+    print(f"Starred: {'tak' if item.get('starred') else 'nie'}")
+    if item.get("notes"):
+        print(f"Notes: {item['notes']}")
+    print()
+    print(item.get("abstract") or "(brak abstraktu)")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="phd-research",
-        description="Lekki research toolkit: arXiv/OpenAlex, notatki i PDF-y.",
+        description="Lekki research toolkit: arXiv/OpenAlex, notatki, PDF-y, biblioteka.",
     )
     subparsers = parser.add_subparsers(dest="command")
 
@@ -210,6 +293,30 @@ def build_parser() -> argparse.ArgumentParser:
     grep.add_argument("--dir", default=None)
     grep.add_argument("--max", type=int, default=10)
     grep.set_defaults(func=cmd_grep)
+
+    library_parser = subparsers.add_parser(
+        "library", help="Lokalna biblioteka: literature/library/references.json"
+    )
+    library_sub = library_parser.add_subparsers(dest="library_command")
+
+    library_list = library_sub.add_parser("list", help="Listuj bibliotekę według tematów")
+    library_list.add_argument("--theme", type=int, default=None)
+    library_list.add_argument("--starred", action="store_true")
+    library_list.add_argument("--json", action="store_true")
+    library_list.set_defaults(func=cmd_library_list)
+
+    library_search = library_sub.add_parser("search", help="Szukaj w lokalnej bibliotece")
+    library_search.add_argument("query", nargs="+")
+    library_search.add_argument("--theme", type=int, default=None)
+    library_search.add_argument("--starred", action="store_true")
+    library_search.add_argument("--limit", type=int, default=10)
+    library_search.add_argument("--json", action="store_true")
+    library_search.set_defaults(func=cmd_library_search)
+
+    library_show = library_sub.add_parser("show", help="Pokaż wpis po citekey")
+    library_show.add_argument("citekey")
+    library_show.add_argument("--json", action="store_true")
+    library_show.set_defaults(func=cmd_library_show)
 
     return parser
 

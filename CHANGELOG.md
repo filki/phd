@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+### 2026-12-23 — biblioteka Zotero (29 prac)
+- Dodano `literature/library/`: kanoniczny `references.json`, `references.bib`, `index.md`, `README.md`, `zotero-map.json`.
+- Zainstalowano Zotero 11.0, włączono Local API, zaimportowano 29 prac: 6 podkolekcji + ★ Starred (17), tagi, abstrakty, citation keys.
+- Dodano `phd-research library list|search|show` (offline) + testy; zestaw testów: 32.
+- Tytuł roboczy zaktualizowany w dokumentach: Self-Perpetuating Conformational Memory Networks for Continual Learning.
+
 ### 2026-12-23 — start
 - Utworzono workspace doktoratu i osobne repo git.
 - Dodano dokumenty startowe: README, AGENTS, docs, szablony, admin.
