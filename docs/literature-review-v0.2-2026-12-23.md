@@ -39,7 +39,9 @@ Uwaga: powyższe to pierwszy przegląd, nie wyczerpująca kwerenda. Część wyn
 
 To nie są obiecane luki. Każdy z tych punktów wymaga czytania literatury i formalnego zdefiniowania; sama kombinacja nazw nie wystarcza.
 
-## P1 — najmniejszy następny problem
+> **A16 — P1 zaktualizowane (23.12.2026):** P1′ i minimalny statyczny Model B: [research-update-a16.md](research-update-a16.md). Poniższy P1 to wersja historyczna.
+
+## P1 — wersja pierwotna (przed A16)
 
 **Zdefiniować „lokalną konfigurację treści” i warunek współistnienia z budżetem zapytania.**
 

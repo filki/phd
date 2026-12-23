@@ -34,3 +34,10 @@ Zasada: data · decyzja · powód · status. Nie usuwamy starych wpisów.
 
 - Decyzja: przyjęto kierunek v0.2 — współistniejące konfiguracje, relacyjna semantyka, stany relacji i utrzymanie niepewności.
 - Status: ustalenia robocze doktoranta; ocena literatury i P1 to propozycja asystenta do dyskusji.
+
+
+## 2026-12-23 — SPCMN A16: odczyt B vs C
+
+- Decyzja: odczyt startuje lokalnie i może rozszerzać nośnik przez lokalną propagację (C); ściśle lokalny odczyt (B) jest baseline’em.
+- Porównanie na parowanych przypadkach i kontrolowanych budżetach; H1: μ_C−μ_B>0.
+- Status: obowiązuje jako kierunek porównania; P1′ i formalizacja B: docs/research-update-a16.md.

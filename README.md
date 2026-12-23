@@ -20,6 +20,7 @@ Główny problem: czy rozproszony system pamięci oparty na samopodtrzymujących
 7. [docs/formalization-review-2026-12-23.md](docs/formalization-review-2026-12-23.md) — ocena formalizmu i propozycja P0.
 8. [docs/research-update-v0.2.md](docs/research-update-v0.2.md) — ustalenia v0.2 (A12–A15, W7–W11, T9–T14, H1–H4).
 9. [docs/literature-review-v0.2-2026-12-23.md](docs/literature-review-v0.2-2026-12-23.md) — wstępny przegląd literatury i propozycja P1.
+10. [docs/research-update-a16.md](docs/research-update-a16.md) — A16: Model B vs C, P1′ i minimalna formalizacja B.
 
 
 ## Narzędzia
