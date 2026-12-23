@@ -41,6 +41,32 @@ Stan: 2026-12-23. Odhaczaj [x]; notatki → literature/notes/.
 - [ ] [A Comprehensive Survey on World Models for Embodied AI (2025)](https://arxiv.org/abs/2510.16732)
 - [ ] [From Generation to Simulation (2026)](https://arxiv.org/abs/2608.23070)
 
+## AI i LLM do researchu (wątek poboczny, dodano 23.12.2026)
+
+Pełna notatka: [literature/ai-for-research-state-of-art.md](ai-for-research-state-of-art.md).
+
+- [ ] [AI for Auto-Research: Roadmap & User Guide (2026)](https://arxiv.org/abs/2605.18661)
+- [ ] [Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap (2026)](https://arxiv.org/abs/2608.05179)
+- [ ] [A Survey of AI Scientists (2025)](https://arxiv.org/abs/2510.23045)
+- [ ] [The AI Scientist — Nature 2026](https://doi.org/10.1038/s41586-026-10265-5) / [arXiv 2606.15497](https://arxiv.org/abs/2606.15497)
+- [ ] [The AI Scientist-v2 (2025)](https://arxiv.org/abs/2504.08066)
+- [ ] [Co-Scientist (2025)](https://arxiv.org/abs/2502.18864)
+- [ ] [Kosmos (2025)](https://arxiv.org/abs/2511.02824)
+- [ ] [Robin — Nature 2026](https://www.nature.com/articles/s41586-026-10652-y)
+- [ ] [PaperBench (2025)](https://arxiv.org/abs/2504.01848)
+- [ ] [AstaBench (ICLR 2026)](https://arxiv.org/abs/2510.21652)
+- [ ] [The More You Automate, the Less You See (2025/PNAS 2026)](https://arxiv.org/abs/2509.08713)
+- [ ] [PaperQA2 (2024)](https://arxiv.org/abs/2409.13740)
+- [ ] [OpenScholar (2024)](https://arxiv.org/abs/2411.14199)
+- [ ] [ScienceAgentBench (ICLR 2025)](https://arxiv.org/abs/2410.05080)
+- [ ] [MLE-bench (ICLR 2025)](https://arxiv.org/abs/2410.07095)
+- [ ] [RE-Bench (2024)](https://arxiv.org/abs/2411.15114)
+- [ ] [MLGym (2025)](https://arxiv.org/abs/2502.14499)
+- [ ] [DeepResearch Bench (2025)](https://arxiv.org/abs/2506.11763)
+- [ ] [AutoResearchBench (2026)](https://arxiv.org/abs/2604.25256)
+- [ ] [DISCERN (2026)](https://arxiv.org/abs/2609.33357)
+- [ ] [TwinLab-Bench (2026)](https://arxiv.org/abs/2611.26248)
+
 ## Uwaga o źródłach
 
 Linki sprawdzone 21–23.12.2026 (arXiv API / abstrakty). Większość to preprinty;
