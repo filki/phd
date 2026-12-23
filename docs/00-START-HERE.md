@@ -9,6 +9,7 @@ Stan: 2026-12-23 · nowy workspace
 - Inspiracja: samopodtrzymujące się konformacje (funkcjonalne priony: CPEB, CPEB3, Orb2), nie dosłowna biologia. World models to potencjalne zastosowanie, nie obowiązkowy pierwszy etap.
 - Główny problem: czy rozproszony system pamięci oparty na samopodtrzymujących się konfiguracjach stanów, adaptacyjnej topologii i lokalnych regułach może poprawić kompromis stabilność–plastyczność–pojemność–regeneracja–koszt.
 - Ocena formalizmu i propozycja P0: [docs/formalization-review-2026-12-23.md](formalization-review-2026-12-23.md).
+- **Aktualizacja v0.2:** [docs/research-update-v0.2.md](research-update-v0.2.md); wstępny przegląd literatury i P1: [docs/literature-review-v0.2-2026-12-23.md](literature-review-v0.2-2026-12-23.md).
 - Biblioteka: [literature/library/index.md](../literature/library/index.md) — 29 prac, 6 tematów, 17 ★ (Zotero 11 + JSON/BibTeX).
 - Opiekun: masz go — uzupełnij [admin/supervisor.md](../admin/supervisor.md).
 - Narzędzia: [docs/ai-research-toolkit.md](ai-research-toolkit.md) — uruchom bash scripts/phd-research --help.

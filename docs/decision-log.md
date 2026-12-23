@@ -28,3 +28,9 @@ Zasada: data · decyzja · powód · status. Nie usuwamy starych wpisów.
 - Decyzja: główny temat to Self-Perpetuating Conformational Memory Networks for Continual Learning (SPCMN), a world models to potencjalne zastosowanie.
 - Powód: kontekst badawczy v2 przekazany przez doktoranta (docs/research-context-v2.md).
 - Status: obowiązuje dla ramy tematu; P0 i ocena formalizmu to propozycja asystenta do dyskusji.
+
+
+## 2026-12-23 — SPCMN v0.2: A12–A15 i semantyka pamięci
+
+- Decyzja: przyjęto kierunek v0.2 — współistniejące konfiguracje, relacyjna semantyka, stany relacji i utrzymanie niepewności.
+- Status: ustalenia robocze doktoranta; ocena literatury i P1 to propozycja asystenta do dyskusji.

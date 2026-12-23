@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+### 2026-12-23 — SPCMN research update v0.2 i przegląd literatury
+- Dodano docs/research-update-v0.2.md (A12–A15, W7–W11, T9–T14, H1–H4).
+- Dodano docs/literature-review-v0.2-2026-12-23.md: wstępny przegląd (data incest, gauge/cycle, identyfikowalność) i propozycja P1.
+- Podlinkowano v0.2 w README i 00-START-HERE.
+
 ### 2026-12-23 — research context v2
 - Dodano docs/research-context-v2.md (SPCMN, A1–A11, W1–W6, T1–T8, plan pierwszego eksperymentu).
 - Dodano docs/formalization-review-2026-12-23.md: krytyczna ocena formalizmu + propozycja P0.
