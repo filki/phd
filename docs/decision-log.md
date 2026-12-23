@@ -21,3 +21,10 @@ Zasada: data · decyzja · powód · status. Nie usuwamy starych wpisów.
 - Decyzja: Zotero 11.0 jako menedżer bibliografii, z włączonym Local API; kanoniczny snapshot w `literature/library/references.json` (+ `.bib`, `index.md`).
 - Powód: lokalny, darmowy, import BibTeX, czytelne API dla agentów; JSON daje offline dostęp i wersjonowanie.
 - Status: obowiązuje. Zapis do Zotero wymaga zgody w oknie Local API Authorization.
+
+
+## 2026-12-23 — SPCMN jako temat główny
+
+- Decyzja: główny temat to Self-Perpetuating Conformational Memory Networks for Continual Learning (SPCMN), a world models to potencjalne zastosowanie.
+- Powód: kontekst badawczy v2 przekazany przez doktoranta (docs/research-context-v2.md).
+- Status: obowiązuje dla ramy tematu; P0 i ocena formalizmu to propozycja asystenta do dyskusji.

@@ -1,5 +1,7 @@
 # Pytanie badawcze
 
+> **Uwaga (23.12.2026):** ten plik to wcześniejsza rama „world models jako główny obszar”. Aktualny kontekst ogólny: [research-context-v2.md](research-context-v2.md); ocena i P0: [formalization-review-2026-12-23.md](formalization-review-2026-12-23.md).
+
 Wersja robocza 1 · 2026-12-23 · do ustalenia z opiekunem.
 
 ## Tytuł roboczy

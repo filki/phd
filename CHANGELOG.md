@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+### 2026-12-23 — research context v2
+- Dodano docs/research-context-v2.md (SPCMN, A1–A11, W1–W6, T1–T8, plan pierwszego eksperymentu).
+- Dodano docs/formalization-review-2026-12-23.md: krytyczna ocena formalizmu + propozycja P0.
+- Zaktualizowano README, start, research-question i decyzję: world models to potencjalne zastosowanie.
+
 ### 2026-12-23 — biblioteka Zotero (29 prac)
 - Dodano `literature/library/`: kanoniczny `references.json`, `references.bib`, `index.md`, `README.md`, `zotero-map.json`.
 - Zainstalowano Zotero 11.0, włączono Local API, zaimportowano 29 prac: 6 podkolekcji + ★ Starred (17), tagi, abstrakty, citation keys.

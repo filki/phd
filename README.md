@@ -2,11 +2,9 @@
 
 **Utworzono:** 2026-12-23 · **Status:** start · **Opiekun:** uzupełnij → [admin/supervisor.md](admin/supervisor.md)
 
-Doktorat z informatyki / data science / AI. Obszar: **world models**. Wątek roboczy:
-**prion-inspired template-directed self-repair** — czy model świata może odbudować
-utraconą funkcję po uszkodzeniu warstw, korzystając z zachowanego „szablonu” wiedzy.
+Doktorat z informatyki / data science / AI. **Tytuł roboczy (23.12.2026):** **Self-Perpetuating Conformational Memory Networks for Continual Learning (SPCMN)**.
 
-**Tytuł roboczy (23.12.2026):** **Self-Perpetuating Conformational Memory Networks for Continual Learning**.
+Główny problem: czy rozproszony system pamięci oparty na samopodtrzymujących się konfiguracjach stanów, adaptacyjnej topologii i lokalnych regułach może poprawić kompromis stabilność–plastyczność–pojemność–regeneracja–koszt? World models to potencjalne zastosowanie, nie obowiązkowy pierwszy etap. Pełny kontekst: [docs/research-context-v2.md](docs/research-context-v2.md).
 
 > To jest workspace, nie publikacja. Wszystkie tezy oznaczaj: **FAKT** (ze źródłem),
 > **HIPOTEZA**, **POMYSŁ**, **DECYZJA**. Nie wymyślaj wyników ani cytatów.
@@ -18,6 +16,8 @@ utraconą funkcję po uszkodzeniu warstw, korzystając z zachowanego „szablonu
 3. [literature/reading-list.md](literature/reading-list.md) — 5 pozycji na start.
 4. [admin/supervisor.md](admin/supervisor.md) — **uzupełnij** dane opiekuna i ustalenia.
 5. [literature/library/index.md](literature/library/index.md) — posegregowana biblioteka: 29 prac, 6 tematów, 17 ★.
+6. [docs/research-context-v2.md](docs/research-context-v2.md) — pełny kontekst badań (A1–A11, W1–W6, T1–T8).
+7. [docs/formalization-review-2026-12-23.md](docs/formalization-review-2026-12-23.md) — ocena formalizmu i propozycja P0.
 
 
 ## Narzędzia
