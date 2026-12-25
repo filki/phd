@@ -23,6 +23,10 @@ Główny problem: czy rozproszony system pamięci oparty na samopodtrzymujących
 8. [docs/research-update-v0.2.md](docs/research-update-v0.2.md) — ustalenia v0.2 (A12–A15, W7–W11, T9–T14, H1–H4).
 9. [docs/literature-review-v0.2-2026-12-23.md](docs/literature-review-v0.2-2026-12-23.md) — wstępny przegląd literatury i propozycja P1.
 10. [docs/research-update-a16.md](docs/research-update-a16.md) — A16: Model B vs C, P1′ i minimalna formalizacja B.
+11. [docs/DS-000-synchronization.md](docs/DS-000-synchronization.md) — D1–D4, P2–P6 (2026-12-25).
+12. [docs/DS-001.md](docs/DS-001.md) — DS-001: predictive correctness vs propagation fitness.
+13. [docs/research-tasks.md](docs/research-tasks.md) — rejestr zadań DS-000, DS-001.
+14. [docs/open-research-problems.md](docs/open-research-problems.md) — otwarte problemy P2–P6.
 
 
 ## Narzędzia

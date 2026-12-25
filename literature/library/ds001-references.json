@@ -1,0 +1,292 @@
+{
+  "schema": "phd.literature.supplement.v1",
+  "task": "DS-001",
+  "created": "2026-12-25",
+  "canonical_library_untouched": true,
+  "zotero_untouched": true,
+  "verification_legend": {
+    "verified-metadata": "DOI resolvable; title/authors/year/venue checked via OpenAlex on 2026-12-25. Nie oznacza pełnego audytu treści.",
+    "unverified": "Nie potwierdzono kompletnych metadanych lub dostępu do tekstu.",
+    "unverified-web": "Źródło webowe/encklopedowe, nie recenzowane."
+  },
+  "items": [
+    {
+      "key": "pastor-satorras2015epidemic",
+      "title": "Epidemic processes in complex networks",
+      "authors": [
+        "Romualdo Pastor-Satorras",
+        "Claudio Castellano",
+        "Piet Van Mieghem",
+        "Alessandro Vespignani"
+      ],
+      "year": 2015,
+      "venue": "Reviews of Modern Physics",
+      "volume": "87",
+      "issue": "3",
+      "pages": "925-979",
+      "doi": "10.1103/RevModPhys.87.925",
+      "url": "https://doi.org/10.1103/RevModPhys.87.925",
+      "role_in_ds001": "SIS thresholds, contact process, graph effects",
+      "verification": "verified-metadata",
+      "verified_via": "OpenAlex DOI lookup 2026-12-25",
+      "full_text_read": false
+    },
+    {
+      "key": "castellano2009statistical",
+      "title": "Statistical physics of social dynamics",
+      "authors": [
+        "Claudio Castellano",
+        "Santo Fortunato",
+        "Vittorio Loreto"
+      ],
+      "year": 2009,
+      "venue": "Reviews of Modern Physics",
+      "volume": "81",
+      "issue": "2",
+      "pages": "591-646",
+      "doi": "10.1103/RevModPhys.81.591",
+      "url": "https://doi.org/10.1103/RevModPhys.81.591",
+      "role_in_ds001": "voter model, consensus, opinion dynamics",
+      "verification": "verified-metadata",
+      "verified_via": "OpenAlex DOI lookup 2026-12-25",
+      "full_text_read": false
+    },
+    {
+      "key": "bikhchandani1992cascades",
+      "title": "A Theory of Fads, Fashion, Custom, and Cultural Change as Informational Cascades",
+      "authors": [
+        "Sushil Bikhchandani",
+        "David A. Hirshleifer",
+        "Ivo Welch"
+      ],
+      "year": 1992,
+      "venue": "Journal of Political Economy",
+      "volume": "100",
+      "issue": "5",
+      "pages": "992-1026",
+      "doi": "10.1086/261849",
+      "url": "https://doi.org/10.1086/261849",
+      "role_in_ds001": "information cascades from local observations",
+      "verification": "verified-metadata",
+      "verified_via": "OpenAlex DOI lookup 2026-12-25",
+      "full_text_read": false
+    },
+    {
+      "key": "banerjee1992herd",
+      "title": "A Simple Model of Herd Behavior",
+      "authors": [
+        "Abhijit V. Banerjee"
+      ],
+      "year": 1992,
+      "venue": "The Quarterly Journal of Economics",
+      "volume": "107",
+      "issue": "3",
+      "pages": "797-817",
+      "doi": "10.2307/2118364",
+      "url": "https://doi.org/10.2307/2118364",
+      "role_in_ds001": "herd behavior",
+      "verification": "verified-metadata",
+      "verified_via": "OpenAlex DOI lookup 2026-12-25",
+      "full_text_read": false
+    },
+    {
+      "key": "degroot1974consensus",
+      "title": "Reaching a Consensus",
+      "authors": [
+        "Morris H. DeGroot"
+      ],
+      "year": 1974,
+      "venue": "Journal of the American Statistical Association",
+      "volume": "69",
+      "issue": "345",
+      "pages": "118-121",
+      "doi": "10.1080/01621459.1974.10480137",
+      "url": "https://doi.org/10.1080/01621459.1974.10480137",
+      "role_in_ds001": "linear opinion pooling; consensus is not truth",
+      "verification": "verified-metadata",
+      "verified_via": "OpenAlex DOI lookup 2026-12-25",
+      "full_text_read": false
+    },
+    {
+      "key": "gneiting2007proper",
+      "title": "Strictly Proper Scoring Rules, Prediction, and Estimation",
+      "authors": [
+        "Tilmann Gneiting",
+        "Adrian E. Raftery"
+      ],
+      "year": 2007,
+      "venue": "Journal of the American Statistical Association",
+      "volume": "102",
+      "issue": "477",
+      "pages": "359-378",
+      "doi": "10.1198/016214506000001437",
+      "url": "https://doi.org/10.1198/016214506000001437",
+      "role_in_ds001": "proper scoring rules for validation metrics",
+      "verification": "verified-metadata",
+      "verified_via": "OpenAlex DOI lookup 2026-12-25",
+      "full_text_read": false
+    },
+    {
+      "key": "taylor1978evolutionary",
+      "title": "Evolutionary stable strategies and game dynamics",
+      "authors": [
+        "Peter Taylor",
+        "Leo B. Jonker"
+      ],
+      "year": 1978,
+      "venue": "Mathematical Biosciences",
+      "volume": "40",
+      "issue": "1-2",
+      "pages": "145-156",
+      "doi": "10.1016/0025-5564(78)90077-9",
+      "url": "https://doi.org/10.1016/0025-5564(78)90077-9",
+      "role_in_ds001": "replicator equation",
+      "verification": "verified-metadata",
+      "verified_via": "OpenAlex DOI lookup 2026-12-25",
+      "full_text_read": false
+    },
+    {
+      "key": "lieberman2005evolutionary",
+      "title": "Evolutionary dynamics on graphs",
+      "authors": [
+        "Erez Lieberman",
+        "Christoph Hauert",
+        "Martin A. Nowak"
+      ],
+      "year": 2005,
+      "venue": "Nature",
+      "volume": "433",
+      "issue": "7023",
+      "pages": "312-316",
+      "doi": "10.1038/nature03204",
+      "url": "https://doi.org/10.1038/nature03204",
+      "role_in_ds001": "graph structure and selection (amplifiers/suppressors)",
+      "verification": "verified-metadata",
+      "verified_via": "OpenAlex DOI lookup 2026-12-25",
+      "full_text_read": false
+    },
+    {
+      "key": "ohtsuki2006simple",
+      "title": "A simple rule for the evolution of cooperation on graphs and social networks",
+      "authors": [
+        "Hisashi Ohtsuki",
+        "Christoph Hauert",
+        "Erez Lieberman",
+        "Martin A. Nowak"
+      ],
+      "year": 2006,
+      "venue": "Nature",
+      "volume": "441",
+      "issue": "7092",
+      "pages": "502-505",
+      "doi": "10.1038/nature04605",
+      "url": "https://doi.org/10.1038/nature04605",
+      "role_in_ds001": "local graph update and selection",
+      "verification": "verified-metadata",
+      "verified_via": "OpenAlex DOI lookup 2026-12-25",
+      "full_text_read": false
+    },
+    {
+      "key": "nowak1992evolutionary",
+      "title": "Evolutionary games and spatial chaos",
+      "authors": [
+        "Martin A. Nowak",
+        "Robert M. May"
+      ],
+      "year": 1992,
+      "venue": "Nature",
+      "volume": "359",
+      "issue": "6398",
+      "pages": "826-829",
+      "doi": "10.1038/359826a0",
+      "url": "https://doi.org/10.1038/359826a0",
+      "role_in_ds001": "spatial/network structure in evolutionary games",
+      "verification": "verified-metadata",
+      "verified_via": "OpenAlex DOI lookup 2026-12-25",
+      "full_text_read": false
+    },
+    {
+      "key": "centola2007complex",
+      "title": "Complex Contagions and the Weakness of Long Ties",
+      "authors": [
+        "Damon M. Centola",
+        "Michael W. Macy"
+      ],
+      "year": 2007,
+      "venue": "American Journal of Sociology",
+      "volume": "113",
+      "issue": "3",
+      "pages": "702-734",
+      "doi": "10.1086/521848",
+      "url": "https://doi.org/10.1086/521848",
+      "role_in_ds001": "threshold and complex contagion",
+      "verification": "verified-metadata",
+      "verified_via": "OpenAlex DOI lookup 2026-12-25",
+      "full_text_read": false
+    },
+    {
+      "key": "lerman2016majority",
+      "title": "The \"Majority Illusion\" in Social Networks",
+      "authors": [
+        "Kristina Lerman",
+        "Xiaoran Yan",
+        "Xin-Zeng Wu"
+      ],
+      "year": 2016,
+      "venue": "PLoS ONE",
+      "volume": "11",
+      "issue": "2",
+      "pages": "e0147617",
+      "doi": "10.1371/journal.pone.0147617",
+      "url": "https://doi.org/10.1371/journal.pone.0147617",
+      "role_in_ds001": "local majority can differ from global majority",
+      "verification": "verified-metadata",
+      "verified_via": "OpenAlex DOI lookup 2026-12-25",
+      "full_text_read": false
+    },
+    {
+      "key": "eigen1971selforganization",
+      "title": "Selforganization of matter and the evolution of biological macromolecules",
+      "authors": [
+        "Manfred Eigen"
+      ],
+      "year": 1971,
+      "venue": "Naturwissenschaften",
+      "volume": "58",
+      "issue": "10",
+      "pages": "465-523",
+      "doi": "10.1007/BF00623322",
+      "url": "https://doi.org/10.1007/BF00623322",
+      "role_in_ds001": "error threshold analogy",
+      "verification": "verified-metadata",
+      "verified_via": "OpenAlex DOI lookup 2026-12-25",
+      "full_text_read": false
+    },
+    {
+      "key": "data-incest-mobius-2026",
+      "title": "Exact Data-Incest Removal for Provenance-Aware Bayesian Fusion via Poset Möbius Inversion",
+      "authors": [],
+      "year": 2026,
+      "venue": "IEEE Xplore",
+      "doi": null,
+      "url": "https://ieeexplore.ieee.org/document/11726597",
+      "verification": "unverified",
+      "verified_via": null,
+      "note": "Widziane tylko w wynikach wyszukiwania; autorzy i pełny tekst niedostępne; nie cytować bez weryfikacji.",
+      "role_in_ds001": "evidence provenance / double counting (wzmianka)"
+    },
+    {
+      "key": "jury-theorems-sep",
+      "title": "Jury Theorems",
+      "authors": [],
+      "year": null,
+      "venue": "Stanford Encyclopedia of Philosophy",
+      "doi": null,
+      "url": "https://plato.stanford.edu/entries/jury-theorems/",
+      "verification": "unverified-web",
+      "verified_via": null,
+      "note": "Źródło encyklopedyczne; wskazówka do twierdzenia Condorceta, nie publikacja recenzowana.",
+      "role_in_ds001": "warunki niezależności jury theorem (wzmianka)"
+    }
+  ]
+}

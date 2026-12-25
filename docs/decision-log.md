@@ -41,3 +41,12 @@ Zasada: data · decyzja · powód · status. Nie usuwamy starych wpisów.
 - Decyzja: odczyt startuje lokalnie i może rozszerzać nośnik przez lokalną propagację (C); ściśle lokalny odczyt (B) jest baseline’em.
 - Porównanie na parowanych przypadkach i kontrolowanych budżetach; H1: μ_C−μ_B>0.
 - Status: obowiązuje jako kierunek porównania; P1′ i formalizacja B: docs/research-update-a16.md.
+
+
+## 2026-12-25 — DS-000: D1–D4 accepted; P2–P6 registered
+
+- Decyzje: D1 (wiedza = konfiguracje stanów węzłów i relacji; A1/A12–A14), D2 (relacje odkrywane w uczeniu; A8), D3 (lokalne interakcje zmieniają także reguły), D4 (emergent rule formation).
+- P3: emergence wybrane jako kierunek; rozróżnienie od replikacji/adaptacji otwarte.
+- P4: parametryczna vs strukturalna emergencja — unresolved. D3: relacja lokalnych θ_i do globalnego θ z P1′/A16 wymaga jawnej decyzji.
+- Kandydackie Φ nie jest zaakceptowaną definicją. Nie wybrano mechanizmu dla P5.
+- Status: przyjęte D1–D4; P2–P6 zarejestrowane w docs/open-research-problems.md.

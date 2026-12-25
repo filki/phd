@@ -77,3 +77,8 @@ Logika i dowody → zbiory → algebra liniowa → analiza → prawdopodobieńst
 ## Stan obecny
 
 Mamy temat, pytanie, założenia, ograniczenia i trade-offy. Nie ma: udowodnionego twierdzenia, potwierdzonej nowości, formalnej definicji SPCMN, architektury ani prototypu. Biblioteka startowa: [literature/library/index.md](../literature/library/index.md). Ocena formalizmu i propozycja P0: [formalization-review-2026-12-23.md](formalization-review-2026-12-23.md).
+
+
+## Aktualizacja DS-000 (2026-12-25)
+
+Nowe decyzje D1–D4 i otwarte problemy P2–P6: [DS-000-synchronization.md](DS-000-synchronization.md). A1–A16, W1–W11, T1–T14, H1–H4 pozostają bez zmian. Analiza P5: [DS-001.md](DS-001.md).

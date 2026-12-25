@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+### 2026-12-25 — DS-000 synchronization and DS-001 P5 analysis
+- Dodano docs/DS-000-synchronization.md: D1–D4, P2–P6, consistency review, kandydackie Φ oznaczone jako nieprzyjęte.
+- Dodano docs/DS-001.md: porównanie M1 autonomicznej propagacji, M2 lokalnej walidacji i M3 reinforcement/decay; twierdzenia, kontrprzykłady, otwarte pytania.
+- Dodano docs/research-tasks.md i docs/open-research-problems.md; zaktualizowano STATUS, decision-log, research-context, README i 00-START-HERE.
+- Dodano literature/library/ds001-references.json/.md: 13 verified-metadata + 2 unverified; główna biblioteka 29 pozycji i Zotero nietknięte.
+
 ### 2026-12-23 — krótki status w plain language
 - Dodano docs/STATUS.md: rozdział ustaleń, propozycji i otwartych kwestii; link w README.
 

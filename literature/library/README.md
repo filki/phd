@@ -66,3 +66,7 @@ bash scripts/phd-research library show alonso2024diffusion
 1. Dopisz pełny rekord do `references.json` (najlepiej z DOI/arXiv).
 2. Dodaj go do Zotero i do właściwej kolekcji + podtagów (theme:..., starred).
 3. Odśwież `index.md` lub poproś o to agenta.
+
+## DS-001 — suplement referencji (2026-12-25)
+
+Nowe pozycje zidentyfikowane w [DS-001](../../docs/DS-001.md): [ds001-references.md](ds001-references.md), [ds001-references.json](ds001-references.json). Główna biblioteka 29 pozycji i Zotero są nietknięte; nowe pozycje są opisane oddzielnie, z flagami weryfikacji.

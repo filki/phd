@@ -73,3 +73,8 @@ Pełna notatka: [literature/ai-for-research-state-of-art.md](ai-for-research-sta
 
 Linki sprawdzone 21–23.12.2026 (arXiv API / abstrakty). Większość to preprinty;
 przed cytowaniem sprawdź wersję i venue. Nie przepisuj liczb z pamięci.
+
+
+## DS-001 — propagation fitness, consensus i selection (2026-12-25)
+
+Analiza: [docs/DS-001.md](../docs/DS-001.md). Nowe referencje: [literature/library/ds001-references.md](library/ds001-references.md) (13 DOI-verified + 2 unverified).

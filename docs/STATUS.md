@@ -1,8 +1,16 @@
-# STATUS — co ustalone? (2026-12-23)
+# STATUS — co ustalone? (aktualizacja 2026-12-25)
 
 ## W jednym zdaniu
 
 Mamy temat, pytanie i wspólny słownik. Nie mamy jeszcze gotowej definicji modelu, implementacji ani wyniku.
+
+## DS-000 i DS-001 (2026-12-25)
+
+- **DS-000 — synchronizacja:** przyjęto D1–D4 i zarejestrowano P2–P6 ([DS-000-synchronization.md](DS-000-synchronization.md)).
+- **D1** wiedza = konfiguracje stanów węzłów i relacji (rozszerza A1, A12–A14); **D2** relacje odkrywane w uczeniu (potwierdza A8); **D3** lokalne interakcje zmieniają także reguły; **D4** emergent rule formation (rozróżnienie parametryczne/strukturalne nierozstrzygnięte).
+- **DS-001** zakończone: porównanie autonomicznej propagacji, walidacji lokalnej i reinforcement/decay dla P5 ([DS-001.md](DS-001.md)). **Nie wybrano mechanizmu**.
+- Nowe referencje: [literature/library/ds001-references.md](../literature/library/ds001-references.md) (13 zweryfikowanych metadanych + 2 unverified).
+- Otwarte problemy i zadania: [open-research-problems.md](open-research-problems.md), [research-tasks.md](research-tasks.md).
 
 ## Ustalone — skrót
 

@@ -1,6 +1,6 @@
 # Start here
 
-Stan: 2026-12-23 · nowy workspace
+Stan: 2026-12-25 (DS-000, DS-001)
 
 ## Gdzie jesteśmy
 
