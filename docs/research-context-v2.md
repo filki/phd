@@ -1,5 +1,7 @@
 # Research context v2 — SPCMN
 
+> **Stan kontekstu: SPCMN v0.3 (DS-002, 2026-12-25).** D5–D15 i przegląd spójności: [DS-002-v0.3-synchronization.md](DS-002-v0.3-synchronization.md). A1–A16, W1–W11, T1–T14, H1–H4 pozostają bez zmian; wszystkie wcześniejsze równania pozostają kandydatami.
+
 Przekazany przez doktoranta: 2026-12-23. Dokument nadrzędny wobec wcześniejszej ramy „world models jako główny obszar” w [research-question.md](research-question.md); tamten tekst zostaje jako wcześniejsza wersja robocza.
 
 ## Temat

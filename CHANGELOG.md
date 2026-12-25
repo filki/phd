@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+### 2026-12-25 — DS-002: SPCMN v0.3 synchronization
+- Dodano docs/DS-002-v0.3-synchronization.md: D5–D15, review spójności, nierozstrzygnięte kwestie.
+- Zaktualizowano STATUS, decision-log, research-context-v2, open-research-problems i research-tasks.
+- Zachowano bibliotekę kanoniczną, suplement DS-001 i wszystkie wcześniejsze decyzje/założenia.
+
 ### 2026-12-25 — DS-000 synchronization and DS-001 P5 analysis
 - Dodano docs/DS-000-synchronization.md: D1–D4, P2–P6, consistency review, kandydackie Φ oznaczone jako nieprzyjęte.
 - Dodano docs/DS-001.md: porównanie M1 autonomicznej propagacji, M2 lokalnej walidacji i M3 reinforcement/decay; twierdzenia, kontrprzykłady, otwarte pytania.

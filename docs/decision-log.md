@@ -50,3 +50,10 @@ Zasada: data · decyzja · powód · status. Nie usuwamy starych wpisów.
 - P4: parametryczna vs strukturalna emergencja — unresolved. D3: relacja lokalnych θ_i do globalnego θ z P1′/A16 wymaga jawnej decyzji.
 - Kandydackie Φ nie jest zaakceptowaną definicją. Nie wybrano mechanizmu dla P5.
 - Status: przyjęte D1–D4; P2–P6 zarejestrowane w docs/open-research-problems.md.
+
+
+## 2026-12-25 — DS-002: SPCMN v0.3 frozen
+
+- Decyzje: przyjęto D5–D15 (individual automata; L2 emergence przez composition; consolidation; conformational selectivity; structural compatibility; unilateral interaction; idempotence; dynamic compatibility; semantic stability; independent observations; consolidation of knowledge configurations).
+- Status: SPCMN v0.3 zamrożone jako stan pojęciowy. Wszystkie wcześniejsze równania pozostają kandydatami; mechanizm propagacji DS-001 nadal nie wybrany.
+- Otwarte: L2 emergence, minimalna heterogeneity, uniform vs adaptive message content, D11 vs P6/H4, formal definitions.

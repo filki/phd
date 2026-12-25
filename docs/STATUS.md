@@ -1,8 +1,15 @@
-# STATUS — co ustalone? (aktualizacja 2026-12-25)
+# STATUS — SPCMN v0.3 (DS-002) · 2026-12-25
 
 ## W jednym zdaniu
 
 Mamy temat, pytanie i wspólny słownik. Nie mamy jeszcze gotowej definicji modelu, implementacji ani wyniku.
+
+## SPCMN v0.3 — DS-002 (2026-12-25)
+
+- Przyjęto D5–D15 i zamrożono stan pojęciowy jako **SPCMN v0.3**: [DS-002-v0.3-synchronization.md](DS-002-v0.3-synchronization.md).
+- Zachowano A1–A16, W1–W11, T1–T14, H1–H4, D1–D4, Model B/C i DS-001. Wszystkie wcześniejsze równania pozostają kandydatami.
+- Nowe pojęcia: automaty jako jednostki, L2 emergence przez kompozycję funkcji, konsolidacja konfiguracji wiedzy, conformational selectivity, dynamic structural compatibility, unilateral interaction, idempotence, semantic stability, niezależne obserwacje.
+- Nadal nierozstrzygnięte: L2 emergence, minimalna heterogeneity, uniform vs adaptive message content, mechanizm propagacji z DS-001, relacja D11 z P6/H4, formalne definicje D6–D15.
 
 ## DS-000 i DS-001 (2026-12-25)
 

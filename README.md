@@ -27,6 +27,7 @@ Główny problem: czy rozproszony system pamięci oparty na samopodtrzymujących
 12. [docs/DS-001.md](docs/DS-001.md) — DS-001: predictive correctness vs propagation fitness.
 13. [docs/research-tasks.md](docs/research-tasks.md) — rejestr zadań DS-000, DS-001.
 14. [docs/open-research-problems.md](docs/open-research-problems.md) — otwarte problemy P2–P6.
+15. [docs/DS-002-v0.3-synchronization.md](docs/DS-002-v0.3-synchronization.md) — SPCMN v0.3: D5–D15 (2026-12-25).
 
 
 ## Narzędzia

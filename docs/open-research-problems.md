@@ -29,3 +29,16 @@ Lokalna zgoda nie jest niezależnym potwierdzeniem ani miarą trafności predykc
 ## Cross-reference
 
 D1–D4 i ich spójność: [DS-000-synchronization.md](DS-000-synchronization.md). Rejestr zadań: [research-tasks.md](research-tasks.md).
+
+
+## Nowe pytania otwarte po SPCMN v0.3 (DS-002)
+
+Bez nowych numerów P (nie nadano ich w DS-002; P2–P6 zachowują dotychczasowe znaczenie):
+
+- formalne znaczenie L2 emergence przez composition funkcji (D5); nie zdefiniowano jeszcze L1/L2;
+- minimalna heterogeneity startowa: preferencja, nie formalny wybór;
+- uniform vs adaptive message content;
+- definicje consolidation (D6, D15), conformational selectivity (D7), structural compatibility (D8/D11), idempotence (D10), restoration (D12), semantic stability (D13);
+- jak independent observations (D14) są definiowane i weryfikowane;
+- jak D11 (brak osobnego message-history register) ma się do P6/H4 (provenance, brak double countingu).
+- mechanizm propagacji z DS-001 pozostaje nie wybrany; D5–D15 nie zmieniają DS-001.

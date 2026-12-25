@@ -1,6 +1,6 @@
 # Start here
 
-Stan: 2026-12-25 (DS-000, DS-001)
+Stan: 2026-12-25 (DS-000, DS-001, DS-002 / SPCMN v0.3)
 
 ## Gdzie jesteśmy
 
@@ -11,6 +11,9 @@ Stan: 2026-12-25 (DS-000, DS-001)
 - Ocena formalizmu i propozycja P0: [docs/formalization-review-2026-12-23.md](formalization-review-2026-12-23.md).
 - **Aktualizacja v0.2:** [docs/research-update-v0.2.md](research-update-v0.2.md); wstępny przegląd literatury i P1: [docs/literature-review-v0.2-2026-12-23.md](literature-review-v0.2-2026-12-23.md).
 - **A16 (odczyt B vs C):** [docs/research-update-a16.md](research-update-a16.md).
+- **DS-000 (2026-12-25):** [docs/DS-000-synchronization.md](DS-000-synchronization.md) — D1–D4, P2–P6.
+- **DS-001 (2026-12-25):** [docs/DS-001.md](DS-001.md) — P5: correctness vs propagation fitness. Nie wybrano mechanizmu.
+- **DS-002 / SPCMN v0.3 (2026-12-25):** [docs/DS-002-v0.3-synchronization.md](DS-002-v0.3-synchronization.md) — D5–D15.
 - Biblioteka: [literature/library/index.md](../literature/library/index.md) — 29 prac, 6 tematów, 17 ★ (Zotero 11 + JSON/BibTeX).
 - Opiekun: masz go — uzupełnij [admin/supervisor.md](../admin/supervisor.md).
 - Narzędzia: [docs/ai-research-toolkit.md](ai-research-toolkit.md) — uruchom bash scripts/phd-research --help.

@@ -6,7 +6,8 @@ Zasada: jedno ID = jedna dostarczona paczka pracy. Statusy: assigned / in_progre
 |---|---|---|---|---|
 | DS-000 | 2026-12-25 | completed | Synchronizacja kontekstu: D1–D4, P2–P6, rejestr, zachowanie A/W/T/H | [DS-000-synchronization.md](DS-000-synchronization.md) |
 | DS-001 | 2026-12-25 | completed (do review) | Teoretyczne porównanie trzech mechanizmów propagacji dla P5 | [DS-001.md](DS-001.md); mechanizm nie wybrany |
-| DS-002+ | — | unassigned | kolejne zadania — nie przypisano jeszcze | — |
+| DS-002 | 2026-12-25 | completed | Synchronizacja SPCMN v0.3: D5–D15 | [DS-002-v0.3-synchronization.md](DS-002-v0.3-synchronization.md) |
+| DS-003+ | — | unassigned | kolejne zadania — nie przypisano jeszcze | — |
 
 ## Zasady dla kolejnych zadań
 
